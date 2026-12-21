@@ -84,6 +84,13 @@
       "outcome": "changed",
       "scope": "Every listed price against the provider's official pricing page on 2026-12-21, with release dates from each provider's changelog: GPT-5.6 Sol back at its list price, GPT-6.3 Astra, GPT-6.2 Sol, Claude Fable 5.2, Gemini Carbon, Neon and Helium added, Gemini 4 Argon removed after Google deprecated it on 2026-12-01, trajectory and events extended; the other fourteen prices unchanged",
       "evidence": "data/refresh-2026-12-21: server/data/inference-prices.json, change-log entries 2026-12-21-gpt-5-6-sol-promo-ended and 2026-12-21-gemini-flagship-carbon"
+    },
+    {
+      "dataset": "frontier-models",
+      "reviewed": "2026-12-21",
+      "outcome": "changed",
+      "scope": "Releases from 2026-10-31 to 2026-12-21 checked against each lab's own announcement, release notes or changelog; seven added (Claude Fable 5.2, Gemini Carbon, Qwen4-Max, GPT-6.2 Astra, GLM-5.4, MiniMax M4, GPT-6.3 Astra) with release facts only, no benchmark rows; no existing row changed and no existing benchmark row re-opened",
+      "evidence": "data/refresh-2026-12-21: server/data/frontier-models.json"
     }
   ]
 }
