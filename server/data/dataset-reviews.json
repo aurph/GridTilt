@@ -77,6 +77,13 @@
       "outcome": "changed",
       "scope": "Every row against its source: nine past events marked completed with a sourced outcome (Long Mott permit, the Campbell and Eddystone orders, PJM's November 16 large-load filings, NVIDIA's Q3 FY2027 results, the November and December FERC meetings, the PJM auction window, the Southeast Order 1920 filings), the Dominion GS-5, EIA outlook and GTC dates re-read and unchanged, and eight dated events added through May 2027",
       "evidence": "data/refresh-2026-12-21: server/data/catalysts.json"
+    },
+    {
+      "dataset": "inference-prices",
+      "reviewed": "2026-12-21",
+      "outcome": "changed",
+      "scope": "Every listed price against the provider's official pricing page on 2026-12-21, with release dates from each provider's changelog: GPT-5.6 Sol back at its list price, GPT-6.3 Astra, GPT-6.2 Sol, Claude Fable 5.2, Gemini Carbon, Neon and Helium added, Gemini 4 Argon removed after Google deprecated it on 2026-12-01, trajectory and events extended; the other fourteen prices unchanged",
+      "evidence": "data/refresh-2026-12-21: server/data/inference-prices.json, change-log entries 2026-12-21-gpt-5-6-sol-promo-ended and 2026-12-21-gemini-flagship-carbon"
     }
   ]
 }
