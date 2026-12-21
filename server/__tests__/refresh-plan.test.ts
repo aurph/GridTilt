@@ -54,7 +54,7 @@ test("every runbook that changes data carries every rule word for word, its bran
     if (plan.mode !== "research" && plan.mode !== "script") continue;
     const body = read(plan.runbook as string).replace(/\s+/g, " ");
     for (const rule of REFRESH_RULES) assert.ok(body.includes(rule), `${plan.runbook} (${id}) is missing the rule: ${rule}`);
-    for (const need of ["npm run check", "npm test", "npm run refresh:verify", "gh pr create --draft", "Seen but not added", `server/data/${plan.files[0]}`]) {
+    for (const need of ["npm run check", "npm test", "npm run refresh:verify", "gh api repos/aurph/GridTilt/pulls", "draft=true", "Seen but not added", `server/data/${plan.files[0]}`]) {
       assert.ok(body.includes(need), `${plan.runbook} does not mention ${need}`);
     }
   }
