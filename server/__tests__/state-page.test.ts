@@ -31,7 +31,7 @@ import { STATE_GRID } from "../../client/src/data/state-grid";
 
 const data = (file: string) => JSON.parse(readFileSync(join(process.cwd(), "server", "data", file), "utf-8"));
 const shipped = data("state-pages.json") as CuratedStates;
-const TODAY = "2026-10-30";
+const TODAY = "2026-12-21";
 
 const input = (over: Partial<StatePageInput> = {}): StatePageInput => ({
   curated: shipped,
@@ -59,13 +59,13 @@ describe("state pages: curated file", () => {
     assert.match(validateStatePages({ states: [{ ...md, code: "VA" }] }).join(), /slug must be "virginia"/, "a slug publishes the state it names");
     assert.equal(slugForState("District of Columbia"), "district-of-columbia");
     assert.match(validateStatePages({ states: [{ ...md, documents: [{ ...md.documents[0], url: "http://example.com" }] }] }).join(), /https/);
-    assert.match(validateStatePages({ states: [{ ...md, documents: [{ ...md.documents[0], date: "2026-10-31" }] }] }).join(), /after the review/);
+    assert.match(validateStatePages({ states: [{ ...md, documents: [{ ...md.documents[0], date: "2026-12-22" }] }] }).join(), /after the review/);
     assert.match(validateStatePages({ states: [{ ...md, documents: [{ ...md.documents[0], kind: "rumor" as never }] }] }).join(), /kind must be/);
     assert.match(validateStatePages({ states: [{ ...md, nextDates: [{ ...md.nextDates[0], date: "soon" }] }] }).join(), /real YYYY-MM-DD/);
     assert.match(validateStatePages({ states: [{ ...md, nextDates: [{ ...md.nextDates[1], through: "2027-05-01" }] }] }).join(), /through must be/);
     assert.match(validateStatePages({ states: [{ ...md, bill: { explanation: "", source: "x", url: "https://x.test" } }] }).join(), /bill needs/);
     assert.match(validateStatePages({ states: [{ ...md, reviewed: "2026-02-30" }] }).join(), /real YYYY-MM-DD/);
-    assert.match(validateStatePages({ states: [{ ...md, reviewed: "2026-10-31" }] }, TODAY).join(), /after today/, "a review cannot be dated in the future");
+    assert.match(validateStatePages({ states: [{ ...md, reviewed: "2026-12-22" }] }, TODAY).join(), /after today/, "a review cannot be dated in the future");
   });
 
   it("the page's review date is the review the ledger records", () => {
@@ -102,7 +102,7 @@ describe("state pages: Maryland", () => {
   });
 
   it("keeps a status snapshot apart from decisions", () => {
-    assert.deepEqual(md.documents.map((d) => d.date), ["2026-09-14", "2026-09-14", "2026-08-27"]);
+    assert.deepEqual(md.documents.map((d) => d.date), ["2026-12-07", "2026-09-14", "2026-09-14", "2026-08-27"]);
     assert.deepEqual(md.statusRecords.map((d) => [d.kind, d.date]), [["status", "2026-07-01"]]);
     assert.ok(!md.documents.some((d) => /site plans/i.test(d.title)), "the county map is not a July 1 decision");
   });
@@ -125,11 +125,11 @@ describe("state pages: Maryland", () => {
     const html = renderStateHtml(md);
     assert.match(html, /<h1>Maryland's grid<\/h1>/);
     assert.ok(html.includes(`anticipated reserve margin ${md.nerc!.margin.toFixed(1)}%`));
-    assert.ok(html.includes("Each checked against its document on October 30, 2026."));
+    assert.ok(html.includes("Each checked against its document on December 21, 2026."));
     assert.ok(html.includes("<strong>As of July 1, 2026, Frederick County: Approved data center site plans"));
     assert.ok(html.includes("May 11 to 21, 2027: Piedmont line evidentiary hearings"));
     assert.ok(html.includes("not yet reviewed field by field"), "projects keep their own review state");
-    assert.ok(!html.includes("Reviewed October 30, 2026."), "no page-wide review stamp");
+    assert.ok(!html.includes("Reviewed December 21, 2026."), "no page-wide review stamp");
     assert.ok(html.includes("a project missing here is not evidence that none exists"));
     assert.ok(html.includes("A statewide residential average blends every utility's residential customers"));
     for (const p of md.projects) assert.ok(html.includes(p.url), p.id);
@@ -242,7 +242,7 @@ describe("state pages: one canonical address, wired through", () => {
 
   it("is in the sitemap, dated by its review, and its data is crawlable", () => {
     const xml = buildSitemap({ tickers: [], clusters: [], articles: [], statePages: loadStatePageSlugs(TODAY) });
-    assert.match(xml, /<loc>https:\/\/gridtilt\.com\/state\/maryland<\/loc>\n    <lastmod>2026-10-30<\/lastmod>/);
+    assert.match(xml, /<loc>https:\/\/gridtilt\.com\/state\/maryland<\/loc>\n    <lastmod>2026-12-21<\/lastmod>/);
     assert.ok(robotsAllows("/api/state-pages"));
     assert.ok(robotsAllows("/api/state-pages/maryland"));
     assert.ok(robotsAllows("/state/maryland"));

@@ -91,6 +91,13 @@
       "outcome": "changed",
       "scope": "Releases from 2026-10-31 to 2026-12-21 checked against each lab's own announcement, release notes or changelog; seven added (Claude Fable 5.2, Gemini Carbon, Qwen4-Max, GPT-6.2 Astra, GLM-5.4, MiniMax M4, GPT-6.3 Astra) with release facts only, no benchmark rows; no existing row changed and no existing benchmark row re-opened",
       "evidence": "data/refresh-2026-12-21: server/data/frontier-models.json"
+    },
+    {
+      "dataset": "state-pages",
+      "reviewed": "2026-12-21",
+      "outcome": "changed",
+      "scope": "Every existing document, bill source and next-date link on the three state pages re-opened and found in place, with their rows unchanged; four documents added, each read in the original (Frederick County's proposed overlay map of December 7, the Virginia SCC's November 24 order for notice and comment in PUR-2026-00131, ERCOT's December 10 Batch Zero verification report and notice, and the Texas PUC's December 17 order in Project No. 58000, read from its opening description only); Texas's two December next dates removed as met, a January 12, 2027 Virginia comment deadline added. The scanned Frederick County order and letter were confirmed as the same files, not re-read line by line",
+      "evidence": "data/refresh-2026-12-21: server/data/state-pages.json"
     }
   ]
 }

@@ -17,7 +17,7 @@ import { join } from "node:path";
 import { longDay, stateIndexRows, statePageLinks, statePagesByCode } from "../state-pages";
 import { loadStatePageIndex, loadStatePageSlugs } from "../../../../server/state-page";
 
-const TODAY = "2026-10-30";
+const TODAY = "2026-12-21";
 const REGISTRY = loadStatePageSlugs(TODAY);
 
 function hrefsIn(html: string): string[] {
