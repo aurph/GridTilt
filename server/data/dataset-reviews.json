@@ -70,6 +70,13 @@
       "outcome": "changed",
       "scope": "Maryland's four documents, three next dates and bill source re-opened and unchanged; Virginia (five documents, two next dates) and Texas (four documents, two next dates) added, each document read in the original",
       "evidence": "improve-oct29: server/data/state-pages.json"
+    },
+    {
+      "dataset": "catalysts",
+      "reviewed": "2026-12-21",
+      "outcome": "changed",
+      "scope": "Every row against its source: nine past events marked completed with a sourced outcome (Long Mott permit, the Campbell and Eddystone orders, PJM's November 16 large-load filings, NVIDIA's Q3 FY2027 results, the November and December FERC meetings, the PJM auction window, the Southeast Order 1920 filings), the Dominion GS-5, EIA outlook and GTC dates re-read and unchanged, and eight dated events added through May 2027",
+      "evidence": "data/refresh-2026-12-21: server/data/catalysts.json"
     }
   ]
 }
