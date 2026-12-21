@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-10-30",
+  "lastRefreshed": "2026-12-21",
   "methodology": "Named AI training and inference superclusters compiled from public announcements (company press releases, Reuters, Tom's Hardware, Data Center Dynamics, SemiAnalysis, utility filings) plus cross-reference to GridTilt's own Power Map registry. Tracked, not exhaustive. Power in MW. 'estimated' lists the field names whose values are GridTilt estimates or announced forward targets not yet realized; sourced values are not listed there. gpuCount is null when the accelerator count is not disclosed; we do not invent one. linkedDeal references a deal id in interconnection-queue.json where a tracked nuclear-for-AI deal applies to the site. Where Epoch AI’s independent satellite-verified estimates cover a site (epoch.ai/data/ai-data-centers, CC-BY), rated IT power is calibrated to their figures and flagged estimated.",
   "clusters": [
     {
@@ -24,6 +24,7 @@
       "onlineDate": "2025",
       "estimated": [],
       "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
         "https://www.fool.com/earnings/call-transcripts/2026/09/11/oracle-orcl-q1-2027-earnings-call-transcript/",
         "https://arrington.house.gov/UploadedFiles/FINAL_Oracle_OAI_Data_Center_Fact_Sheet_092225b.pdf",
         "https://www.crusoe.ai/resources/newsroom/crusoe-expands-ai-data-center-campus-in-abilene-to-1-2-gigawatts",
@@ -31,7 +32,7 @@
         "https://www.crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
         "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene"
       ],
-      "notes": "Stargate I. Oracle runs the campus as cloud capacity for OpenAI; Crusoe designs, builds and operates the eight buildings. On Sept 10, 2026 Oracle said 6 of 8 buildings, 618 MW and 75% of total capacity, had been delivered; the rest is due by the end of 2026. Rated is that delivered figure (Oracle does not say whether it is IT or facility power); planned is the 1.2 GW grid interconnection. The two use different bases, so rated divided by planned is not delivery progress; Oracle's own figure is 75%. GPU target: more than 450,000 GB200; no cumulative installed count has been disclosed. The on-site gas turbines are backup. A potential 600 MW expansion announced in September 2025 was dropped in March 2026. Crusoe's adjacent 900 MW campus for Microsoft is a separate site.",
+      "notes": "Stargate I. Oracle runs the campus as cloud capacity for OpenAI; Crusoe designs, builds and operates the eight buildings. On Sept 10, 2026 Oracle said 6 of 8 buildings, 618 MW and 75% of total capacity, had been delivered; the rest is due by the end of 2026. Rated is that delivered figure (Oracle does not say whether it is IT or facility power); planned is the 1.2 GW grid interconnection. The two use different bases, so rated divided by planned is not delivery progress; Oracle's own figure is 75%. GPU target: more than 450,000 GB200; no cumulative installed count has been disclosed. The on-site gas turbines are backup. A potential 600 MW expansion announced in September 2025 was dropped in March 2026. Crusoe's adjacent 900 MW campus for Microsoft is a separate site. On Dec 14, 2026 Oracle's Q2 FY2027 earnings release announced the completion of the campus, ahead of schedule. The release gives no megawatt or GPU figure, so rated power stays at the 618 MW Oracle stated on Sept 10.",
       "reviewed": "2026-09-28",
       "mapFacilityIds": [
         18
@@ -45,6 +46,16 @@
           "source": "Oracle Q1 FY2027 earnings call (Clay Magouyrk)",
           "url": "https://www.fool.com/earnings/call-transcripts/2026/09/11/oracle-orcl-q1-2027-earnings-call-transcript/",
           "published": "2026-09-10",
+          "primary": true
+        },
+        {
+          "field": "status",
+          "value": "Oracle announced the completion of its gigawatt-scale AI datacenter campus in Abilene, ahead of schedule; no megawatt figure in the release",
+          "kind": "operating",
+          "asOf": "2026-12-14",
+          "source": "Oracle Q2 FY2027 earnings release (8-K exhibit 99.1)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+          "published": "2026-12-14",
           "primary": true
         },
         {
@@ -1090,7 +1101,7 @@
     {
       "id": "project-jade-cheyenne",
       "name": "Project Jade (Cheyenne)",
-      "operator": "Crusoe + Tallgrass",
+      "operator": "Google",
       "status": "construction",
       "location": {
         "city": "Cheyenne",
@@ -1103,7 +1114,7 @@
       "chipType": "undisclosed",
       "ratedPowerMW": 0,
       "plannedPowerMW": 2700,
-      "energySource": "on-site gas (Tallgrass)",
+      "energySource": "702 MW natural gas fuel cells with carbon capture (contracted with AEP, Bloom Energy cells), plus gas generators operated by Tallgrass and Black Hills Energy",
       "workload": "mixed",
       "linkedDeal": null,
       "onlineDate": "2027",
@@ -1111,13 +1122,15 @@
         "plannedPowerMW"
       ],
       "sources": [
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+        "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
         "https://www.datacenterdynamics.com/en/news/crusoe-pauses-work-on-18gw-cheyenne-wyoming-data-center-at-the-request-of-our-customer/",
         "https://cowboystatedaily.com/2026/06/11/partner-pulling-out-doesnt-slow-huge-2-7gw-cheyenne-project-jade-data-center/",
         "https://www.datacenterdynamics.com/en/news/crusoe-gets-go-ahead-for-18gw-data-center-campus-and-power-plant-in-cheyenne-wyoming/",
         "https://www.crusoe.ai/resources/newsroom/crusoe-and-tallgrass-announce-ai-data-center-in-wyoming",
         "https://tallgrass.com/newsroom/press-releases/Crusoe"
       ],
-      "notes": "The Cheyenne 'Project Jade' campus (formerly Crusoe + Tallgrass). Crusoe paused and exited development ~April-June 2026 (reportedly after Google, the customer, raised cost/timeline concerns); Tallgrass continues the power side. Grew to 2.7 GW, with headroom toward 10 GW. Data-center developer now undisclosed. Previously also tracked as a second entry; merged Sept 2026 (Epoch cross-validation exposed the duplicate). Reported scale ranges 1.8-2.7 GW across coverage; the higher figure is held as an estimate.",
+      "notes": "The Cheyenne 'Project Jade' campus (formerly Crusoe + Tallgrass). Crusoe paused and exited development ~April-June 2026 (reportedly after Google, the customer, raised cost/timeline concerns); Tallgrass continues the power side. Grew to 2.7 GW, with headroom toward 10 GW. Data-center developer now undisclosed. Previously also tracked as a second entry; merged Sept 2026 (Epoch cross-validation exposed the duplicate). Reported scale ranges 1.8-2.7 GW across coverage; the higher figure is held as an estimate. On November 5, 2026 Google announced its first Wyoming data center, a $17 billion investment in Laramie County with Tallgrass Energy, Black Hills Energy, AEP and Related Digital, and on November 6 Crusoe said Google had acquired its southeast Wyoming site, ending Crusoe's pre-development work. Google's post states the 702 MW fuel cell development but no data center megawatts, so the 2.7 GW planned figure stays an estimate from earlier coverage. Google says the data center will be air-cooled.",
       "announced": "2025-07-24",
       "announcedSource": "https://tallgrass.com/newsroom/press-releases/Crusoe"
     },
@@ -1354,7 +1367,7 @@
       "gpuCount": null,
       "chipType": "NVIDIA",
       "ratedPowerMW": 130,
-      "plannedPowerMW": 1600,
+      "plannedPowerMW": 1630,
       "energySource": "grid",
       "workload": "mixed",
       "linkedDeal": null,
@@ -1363,12 +1376,13 @@
         "ratedPowerMW"
       ],
       "sources": [
+        "https://www.galaxy.com/newsroom/ercot-confirms-1-63-gw-of-base-load-power-capacity-at-galaxys-helios-data-center-campus",
         "https://www.convergedigest.com/coreweave-locks-in-800-mw-at-galaxys-helios-campus-in-texas/",
         "https://www.datacenterdynamics.com/en/news/galaxy-digital-closes-14bn-debt-facility-for-helios-data-center-campus-in-texas/",
         "https://www.prnewswire.com/news-releases/galaxy-completes-ercot-interconnection-studies-and-secures-approval-for-additional-830-megawatts-at-helios-data-center-campus-doubling-total-approved-power-capacity-to-over-1-6-gigawatts-302662509.html",
         "https://epoch.ai/data/ai-data-centers"
       ],
-      "notes": "Galaxy Digital's Helios campus in Dickens County TX (former bitcoin-mining site): ~833 MW committed to CoreWeave under 15-year leases, first tranche energizing from early 2026. A further 830 MW ERCOT approval (Jan 2026) doubled total approved + contracted capacity past 1.6 GW; the new tranche is development runway, not yet leased. First phases live per Epoch’s satellite-verified estimate; build continues. Rated power calibrated to Epoch AI’s satellite-derived IT-power estimate (CC-BY, Sept 2026)."
+      "notes": "Galaxy Digital's Helios campus in Dickens County TX (former bitcoin-mining site): ~833 MW committed to CoreWeave under 15-year leases, first tranche energizing from early 2026. A further 830 MW ERCOT approval (Jan 2026) doubled total approved + contracted capacity past 1.6 GW; the new tranche is development runway, not yet leased. First phases live per Epoch’s satellite-verified estimate; build continues. Rated power calibrated to Epoch AI’s satellite-derived IT-power estimate (CC-BY, Sept 2026). Galaxy said on December 17, 2026 that ERCOT confirmed Base Load classifications for Helios I (800 MW) and Helios II (830 MW), 1.63 GW of gross power capacity, after the Batch Zero verification; planned power is that gross figure. Galaxy expects Helios I Phase II to begin energizing in 2027, followed by Helios I Phase III and Helios II in 2028. Helios III was confirmed as Studied Load for up to 1 GW and is not counted here."
     },
     {
       "id": "iren-sweetwater",
@@ -1431,7 +1445,7 @@
       "id": "applied-digital-harwood",
       "name": "Applied Digital Polaris Forge 2 (Harwood)",
       "operator": "Applied Digital",
-      "status": "construction",
+      "status": "operational",
       "location": {
         "city": "Harwood",
         "state": "ND",
@@ -1441,7 +1455,7 @@
       "gridRegion": "MISO",
       "gpuCount": null,
       "chipType": "undisclosed",
-      "ratedPowerMW": 0,
+      "ratedPowerMW": 25,
       "plannedPowerMW": 280,
       "energySource": "grid",
       "workload": "mixed",
@@ -1449,10 +1463,11 @@
       "onlineDate": "2026",
       "estimated": [],
       "sources": [
+        "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
         "https://www.datacenterdynamics.com/en/news/applied-digital-plans-280mw-ai-data-center-campus-in-north-dakota/",
         "https://ir.applieddigital.com/news-events/press-releases/detail/127"
       ],
-      "notes": "Applied Digital's second North Dakota AI campus ('Polaris Forge 2') near Harwood/Fargo, ~280 MW initial and scalable, on wind-heavy MISO grid; broke ground Sept 2025, initial capacity 2026. Separate from the Ellendale campus that hosts CoreWeave."
+      "notes": "Applied Digital's second North Dakota AI campus ('Polaris Forge 2') near Harwood/Fargo, ~280 MW initial and scalable, on wind-heavy MISO grid; broke ground Sept 2025, initial capacity 2026. Separate from the Ellendale campus that hosts CoreWeave. Applied Digital said on November 24, 2026 that the first 25 MW data hall reached Ready for Service and that base-build commissioning was complete for the first 75 MW of the initial 150 MW building, which is fully leased under a hyperscaler's 200 MW lease at the campus. Rated power is that 25 MW of critical IT load."
     },
     {
       "id": "terawulf-lake-mariner",
@@ -7469,6 +7484,58 @@
       "notes": "About 664 acres east of Taylor in Williamson County, previously known as Project Mustang. The developers' October 9, 2026 release says the joint venture secured approval of its development agreement and that the site has the potential to deliver up to one gigawatt of hyperscale data center capacity, served by dedicated behind-the-meter natural gas generation; it does not say whether 1 GW is IT or facility power. Construction 2027 to 2029 with first power targeted for the first half of 2028. No tenant named. Map point is the city centroid.",
       "announced": "2026-10-09",
       "announcedSource": "https://natlawreview.com/press-releases/co-development-partners-big-watt-digital-and-powerhouse-data-centers"
+    },
+    {
+      "id": "stn-odessa-ai-campus-tx",
+      "name": "STN Odessa AI Campus (STN / ChronoScale)",
+      "operator": "STN / ChronoScale",
+      "status": "announced",
+      "location": {
+        "city": "Odessa",
+        "state": "TX",
+        "lat": 31.8457,
+        "lng": -102.3676
+      },
+      "gridRegion": "ERCOT",
+      "gpuCount": null,
+      "chipType": null,
+      "ratedPowerMW": 0,
+      "plannedPowerMW": 350,
+      "energySource": "on-site power generation with battery storage (fuel not stated in the release)",
+      "workload": "mixed",
+      "linkedDeal": null,
+      "onlineDate": "2027",
+      "estimated": [],
+      "sources": [
+        "https://www.stninc.com/newsroom/stn-and-chronoscale-form-partnership-to-develop-odessa-ai-campus"
+      ],
+      "notes": "STN said on November 18, 2026 that it formed a 50/50 partnership with ChronoScale Holdings to develop its AI data center campus in Odessa for a frontier AI lab it does not name. The first 65 MW phase has been ordered and is scheduled for deployment in the first half of 2027, in a planned three-phase deployment totaling up to 350 MW; the release does not say whether those figures are IT or facility power. The campus uses on-site power generation, battery storage and STN's factory-built data centers. Map point is the city centroid."
+    },
+    {
+      "id": "terawulf-muskie-grayson-ky",
+      "name": "TeraWulf Muskie Data Campus (Grayson)",
+      "operator": "TeraWulf",
+      "status": "announced",
+      "location": {
+        "city": "Grayson",
+        "state": "KY",
+        "lat": 38.3326,
+        "lng": -82.9485
+      },
+      "gridRegion": "PJM",
+      "gpuCount": null,
+      "chipType": null,
+      "ratedPowerMW": 0,
+      "plannedPowerMW": 1000,
+      "energySource": "grid (Kentucky Power; a new 760 MW gas plant proposed to serve the load)",
+      "workload": "mixed",
+      "linkedDeal": null,
+      "onlineDate": "2029",
+      "estimated": [],
+      "sources": [
+        "https://www.aep.com/news/releases/read/12385"
+      ],
+      "notes": "Kentucky Power said on November 13, 2026 that it filed plans with the Kentucky Public Service Commission to serve TeraWulf's planned Muskie Data Campus in Grayson, which it expects to support up to 1 gigawatt of contracted electric demand in phases by 2029, subject to regulatory approval and construction schedules. The 1 GW is contracted utility demand, not IT load. Kentucky Power seeks approval for a new 760 MW combined-cycle gas facility next to its Big Sandy unit in Louisa and a new transmission substation; it says decisions could come as early as mid-2027. No tenant is named in the release. Map point is the city centroid."
     }
   ]
 }

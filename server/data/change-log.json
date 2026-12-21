@@ -342,6 +342,27 @@
         "source": "Gemini API changelog, Dec 1, 2026",
         "url": "https://gridtilt.com/neocloud-intel?tab=economics"
       }
+    },
+    {
+      "id": "2026-12-21-applied-digital-harwood-first-capacity",
+      "kind": "update",
+      "entity": "clusters/applied-digital-harwood",
+      "field": "Rated power and status",
+      "before": "0 MW rated, construction",
+      "after": "25 MW critical IT ready for service (Applied Digital, Nov 24, 2026), operational",
+      "source": "Applied Digital press release, November 24, 2026",
+      "sourceUrl": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
+      "sourceDate": "2026-11-24",
+      "reviewed": "2026-12-21",
+      "scope": "Compute Frontier, Power Map AI Clusters view, cluster metrics",
+      "rationale": "The developer stated the first data hall at Polaris Forge 2 reached Ready for Service; the row had no live capacity.",
+      "short": {
+        "label": "Applied Digital Polaris Forge 2 (Harwood) rated power",
+        "before": "0 MW, under construction",
+        "after": "25 MW ready for service",
+        "source": "Applied Digital release, Nov 24, 2026",
+        "url": "https://gridtilt.com/compute-frontier/applied-digital-harwood"
+      }
     }
   ]
 }

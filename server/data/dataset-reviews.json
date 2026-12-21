@@ -98,6 +98,13 @@
       "outcome": "changed",
       "scope": "Every existing document, bill source and next-date link on the three state pages re-opened and found in place, with their rows unchanged; four documents added, each read in the original (Frederick County's proposed overlay map of December 7, the Virginia SCC's November 24 order for notice and comment in PUR-2026-00131, ERCOT's December 10 Batch Zero verification report and notice, and the Texas PUC's December 17 order in Project No. 58000, read from its opening description only); Texas's two December next dates removed as met, a January 12, 2027 Virginia comment deadline added. The scanned Frederick County order and letter were confirmed as the same files, not re-read line by line",
       "evidence": "data/refresh-2026-12-21: server/data/state-pages.json"
+    },
+    {
+      "dataset": "clusters",
+      "reviewed": "2026-12-21",
+      "outcome": "changed",
+      "scope": "Company releases and filings from 2026-10-31 to 2026-12-21 for the largest tracked clusters and for new US campuses of 300 MW or more: Polaris Forge 2 first 25 MW ready for service per Applied Digital, Helios base load confirmed at 1.63 GW per Galaxy, the Cheyenne campus acquired by Google per Google and Crusoe, Oracle's announced completion of Abilene recorded without changing its figures, and two campuses added (STN Odessa, TeraWulf Muskie). Not a row-by-row review of all 243 clusters; Epoch calibrations were not re-run",
+      "evidence": "data/refresh-2026-12-21: server/data/clusters.json, change-log entry 2026-12-21-applied-digital-harwood-first-capacity"
     }
   ]
 }
