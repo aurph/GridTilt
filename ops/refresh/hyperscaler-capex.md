@@ -19,7 +19,7 @@ earlier runs; everything you need is in the repository. Read AGENTS.md first.
 git fetch origin && git checkout main && git pull --ff-only origin main
 npm ci
 npm run refresh:status
-gh pr list --state open --search "head:refresh/hyperscaler-capex-"
+gh api "repos/aurph/GridTilt/pulls?state=open&per_page=100" --jq '.[] | select(.head.ref | startswith("refresh/hyperscaler-capex-")) | "\(.number) \(.head.ref) \(.title)"'
 ```
 
 - If `refresh:status` does not list `hyperscaler-capex` as overdue and nobody asked you for this
@@ -131,7 +131,7 @@ area first, a plain body listing what was added and what changed. Example subjec
 
 ```
 git push -u origin refresh/hyperscaler-capex-<YYYY-MM-DD>
-gh pr create --draft --base main --title "Capex: Q4 2026 guides from each company's earnings documents" --body-file <file>
+gh api repos/aurph/GridTilt/pulls -f title="Capex: Q4 2026 guides from each company's earnings documents" -f head="$(git branch --show-current)" -f base=main -F draft=true -F body=@<file>
 ```
 
 The PR body, in this order:

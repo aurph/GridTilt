@@ -17,7 +17,7 @@ Read AGENTS.md (sections 3, 4 and 5) and ops/refresh/README.md.
 First confirm you can do the one thing this run exists for:
 
 ```
-gh auth status
+gh api repos/aurph/GridTilt --jq .full_name
 git push --dry-run origin HEAD:refs/heads/refresh/preflight-check
 ```
 
@@ -25,11 +25,16 @@ If either fails, you cannot open a PR. Do no research. Stop and report exactly t
 the error text, as the first line of your final message: a run that researches for an hour
 and then cannot push leaves nothing behind.
 
+Use `gh api` for everything on GitHub, as the runbooks do. In a cloud session `gh pr` and
+`gh issue` commands are refused with a 403 whatever access the run has, so never fall back
+to them. If a site you need is refused as outside the allowed network domains, do not work
+around it: name the site in your final message so the owner can allow it.
+
 ## 2. See what is due
 
 ```
 npm run refresh:status
-gh pr list --state open --json number,title,headRefName,isDraft,createdAt
+gh api "repos/aurph/GridTilt/pulls?state=open&per_page=100" --jq '.[] | "\(.number) \(.head.ref) draft=\(.draft) \(.created_at) \(.title)"'
 ```
 
 `refresh:status` prints every dataset with its cadence, days overdue, an action and its
@@ -63,7 +68,7 @@ For each dataset left, in order:
    npm run refresh:verify
    ```
 
-4. Push the branch and open one draft PR against main with `gh pr create --draft`, as the
+4. Push the branch and open one draft PR against main with the `gh api` call the
    runbook describes. One PR per dataset; never combine two datasets in a branch.
 5. Return to main before starting the next dataset.
 

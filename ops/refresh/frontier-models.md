@@ -19,7 +19,7 @@ earlier runs; everything you need is in the repository. Read AGENTS.md first.
 git fetch origin && git checkout main && git pull --ff-only origin main
 npm ci
 npm run refresh:status
-gh pr list --state open --search "head:refresh/frontier-models-"
+gh api "repos/aurph/GridTilt/pulls?state=open&per_page=100" --jq '.[] | select(.head.ref | startswith("refresh/frontier-models-")) | "\(.number) \(.head.ref) \(.title)"'
 ```
 
 - If `refresh:status` does not list `frontier-models` as overdue and nobody asked you for this
@@ -132,7 +132,7 @@ area first, a plain body listing what was added and what changed. Example subjec
 
 ```
 git push -u origin refresh/frontier-models-<YYYY-MM-DD>
-gh pr create --draft --base main --title "Frontier: December releases from each lab's own announcement" --body-file <file>
+gh api repos/aurph/GridTilt/pulls -f title="Frontier: December releases from each lab's own announcement" -f head="$(git branch --show-current)" -f base=main -F draft=true -F body=@<file>
 ```
 
 The PR body, in this order:

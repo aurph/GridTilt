@@ -22,7 +22,7 @@ earlier runs; everything you need is in the repository. Read AGENTS.md first.
 git fetch origin && git checkout main && git pull --ff-only origin main
 npm ci
 npm run refresh:status
-gh pr list --state open --search "head:deals/refresh-"
+gh api "repos/aurph/GridTilt/pulls?state=open&per_page=100" --jq '.[] | select(.head.ref | startswith("deals/refresh-")) | "\(.number) \(.head.ref) \(.title)"'
 ```
 
 - If `refresh:status` does not list `interconnection-queue` as overdue and nobody asked you for this
@@ -191,7 +191,7 @@ area first, a plain body listing what was added and what changed. Example subjec
 
 ```
 git push -u origin deals/refresh-<YYYY-MM-DD>
-gh pr create --draft --base main --title "Deals: December refresh from the parties' own documents" --body-file <file>
+gh api repos/aurph/GridTilt/pulls -f title="Deals: December refresh from the parties' own documents" -f head="$(git branch --show-current)" -f base=main -F draft=true -F body=@<file>
 ```
 
 The PR body, in this order:
