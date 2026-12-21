@@ -41,6 +41,27 @@ jobs:
       - name: Test
         run: npm test
 
+      # The data gate for refresh PRs (ops/refresh/README.md): sources, dates,
+      # no em dashes, no new "correction" entries. On a pull request the base
+      # branch is fetched so a stamp or review date that went backwards is
+      # caught; a push has nothing to compare with and skips that one check.
+      - name: Fetch the base branch
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: git fetch --no-tags --depth=1 origin "+refs/heads/$BASE_REF:refs/remotes/origin/$BASE_REF"
+
+      - name: Refresh verify
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            npm run refresh:verify -- --base "origin/$BASE_REF"
+          else
+            npm run refresh:verify -- --no-base
+          fi
+
       # A green test suite with a broken build still cannot deploy.
       - name: Build
         run: npm run build

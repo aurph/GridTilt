@@ -10,7 +10,9 @@
     "check": "tsc",
     "test": "TZ=America/New_York TSX_TSCONFIG_PATH=tsconfig.test.json node --import tsx --test server/__tests__/*.test.ts client/src/lib/__tests__/*.test.ts client/src/lib/__tests__/*.test.tsx",
     "backtest:indices": "tsx scripts/backtest-indices.ts",
-    "smoke": "tsx scripts/smoke.ts"
+    "smoke": "tsx scripts/smoke.ts",
+    "refresh:status": "tsx scripts/refresh-status.ts",
+    "refresh:verify": "tsx scripts/refresh-verify.ts"
   },
   "dependencies": {
     "@radix-ui/react-collapsible": "^1.1.4",

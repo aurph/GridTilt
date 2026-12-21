@@ -169,7 +169,7 @@ handler); keep in sync. G+1 Grid, G+2 Compute, G+3 Markets, G+4 Research.
   helmet, express-rate-limit.
 - Tests: Node's built-in runner. `npm test` = server/__tests__ + client/src/lib/__tests__ (about 1,150 tests). No component/DOM tests.
 - Scripts: `dev` (tsx), `build` (script/build.ts: vite client + esbuild server to dist/index.cjs),
-  `start`, `check` (tsc), `test`, `backtest:indices`.
+  `start`, `check` (tsc), `test`, `backtest:indices`, `refresh:status`, `refresh:verify`.
 - Persistence: JSON in server/data/ plus content/blog/articles.json, except subscribers: Postgres
   via DATABASE_URL (server/subscriber-store.ts, raw `pg`, no ORM). Production without DATABASE_URL
   answers signups 503; the JSON file is development/test only. NO Drizzle, NO shared/ dir, NO
@@ -283,14 +283,31 @@ Schedulers (no node-cron anywhere):
   Kill switch X_POSTING_ENABLED defaults OFF.
 - Power agreements (interconnection-queue.json agreement rows), weekly since 2026-11-19: a scheduled
   cloud research run on Mondays at 11:00 UTC (the routine "GridTilt weekly power agreements check" on
-  Jack's account) checks the parties' own documents, then opens one draft PR from
-  `deals/refresh-<date>` against main, with every quote in the body. It never merges; nothing reaches
-  the site until Jack merges and redeploys. It waits until main's lastChecked is 2026-11-19 or later.
+  Jack's account) opens one draft PR from `deals/refresh-<date>` against main and never merges;
+  nothing reaches the site until Jack merges and redeploys. Its procedure is
+  ops/refresh/power-agreements.md, the one copy; see "Refresh pipeline" below.
 - Curated GPU prices (gpu-rental-prices.json) are refreshed by hand: a research pass against
   provider and aggregator pages, then an adversarial check of every number, then a PR. The
-  retired n8n model-API flows (2026-10-27) are gone; ops/n8n keeps only the history backup.
+  retired n8n model-API flows (2026-10-27) are gone; ops/n8n keeps only the history backup. No scheduled
+  agent refreshes GPU prices: ops/refresh/gpu-prices.md says paused.
 - Request-piggybacked daily recorders: /api/kpis appends index-history.json (live data, weekdays,
   after 10 AM ET only); /api/gpu-prices/metrics appends gpu-price-history.json.
+
+Refresh pipeline (ops/refresh/, 2026-12): scheduled agents refresh the hand-curated data and open
+draft PRs; Jack reviews, merges and redeploys. Nothing an agent does reaches the site on its own.
+- ops/refresh/README.md indexes one runbook per dataset, each a complete prompt for an agent with a
+  fresh clone, web access and `gh`. ops/refresh/DISPATCH.md is the one prompt for a scheduled agent
+  that works through whatever is overdue, one draft PR per dataset.
+- `npm run refresh:status` prints each registered dataset, its cadence, days overdue and its
+  runbook, from the registry /api/data-status reads. server/refresh-plan.ts maps registry ids to
+  runbooks and holds the seven rules every runbook carries word for word.
+- `npm run refresh:verify` is the gate (server/refresh-verify.ts), run by CI on every PR against the
+  PR's base branch: schema, a source and a well-formed https link on every dated row, no future
+  dates, no stamp or review date older than the base's, no new change-log "correction", no em dash.
+  What main already carried when it landed is named in LEGACY_EXCEPTIONS and reported, not failed;
+  never add to that list to get a refresh through.
+- A new dataset needs a registry entry, a refresh-plan entry, a runbook, a README row and a schema
+  in refresh-verify.ts; refresh-plan.test.ts and refresh-verify.test.ts name whichever is missing.
 
 server/data custody (the fragility map):
 - Announcement dates (deal rows in interconnection-queue.json, rows in clusters.json): optional
@@ -430,7 +447,8 @@ Documented, not to fix casually or silently:
   shows the measured gauges; no client fetches /api/kpis. The route still computes and appends to
   index-history.json on purpose, because the series is public, has a backtest and a committed
   seed, and the indices.ts constants are do-not-touch. Rationale sits at the route.
-- CI runs on every push and PR (.github/workflows/ci.yml, Node 22): typecheck, tests, build, a
+- CI runs on every push and PR (.github/workflows/ci.yml, Node 22): typecheck, tests, the data
+  refresh gate (`npm run refresh:verify`), build, a
   reporting-only slop scan, and `npm audit` which DOES fail the build on a new high advisory.
 - Durability (audit M2): subscribers moved to Postgres (T17: one row per address with a state,
   suppressions kept as email hashes, explicit one-time imports, backup/restore in
