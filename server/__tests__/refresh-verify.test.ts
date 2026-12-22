@@ -117,11 +117,11 @@ test("source: a date or a status needs the page it was read from", () => {
 });
 
 test("future-date: a review, a stamp or a publication date cannot be ahead of today", () => {
-  const f = run(withEdit("clusters.json", (r) => (r.lastRefreshed = "2026-12-25")), null, TODAY);
+  const f = run(withEdit("clusters.json", (r) => (r.lastRefreshed = "2099-12-25")));
   assert.deepEqual(of(f, "future-date").map((x) => x.where), ["lastRefreshed"]);
-  const month = run(withEdit("gpu-rental-prices.json", (r) => (r.models[0].asOf = "2027-01")), null, TODAY);
+  const month = run(withEdit("gpu-rental-prices.json", (r) => (r.models[0].asOf = "2099-01")));
   assert.equal(of(month, "future-date").length, 1);
-  const review = run(withEdit("dataset-reviews.json", (r) => (r.reviews[0].reviewed = "2027-01-02")), null, TODAY);
+  const review = run(withEdit("dataset-reviews.json", (r) => (r.reviews[0].reviewed = "2099-01-02")));
   assert.equal(of(review, "future-date").length, 1);
 });
 
@@ -132,8 +132,6 @@ test("future-date: the calendar, a state's next dates and online dates are meant
       ...{ "clusters.json": withEdit("clusters.json", (r) => (r.clusters[0].onlineDate = "2029-06"))["clusters.json"] },
       ...{ "state-pages.json": withEdit("state-pages.json", (r) => (r.states[0].nextDates[0].date = "2028-03-01"))["state-pages.json"] },
     },
-    null,
-    TODAY,
   );
   assert.deepEqual(of(f, "future-date"), []);
   assert.equal(isAfter("2026-12", TODAY), false, "the current month is not the future");
