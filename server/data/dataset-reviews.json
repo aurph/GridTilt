@@ -70,6 +70,41 @@
       "outcome": "changed",
       "scope": "Maryland's four documents, three next dates and bill source re-opened and unchanged; Virginia (five documents, two next dates) and Texas (four documents, two next dates) added, each document read in the original",
       "evidence": "improve-oct29: server/data/state-pages.json"
+    },
+    {
+      "dataset": "catalysts",
+      "reviewed": "2026-12-21",
+      "outcome": "changed",
+      "scope": "Every row against its source: nine past events marked completed with a sourced outcome (Long Mott permit, the Campbell and Eddystone orders, PJM's November 16 large-load filings, NVIDIA's Q3 FY2027 results, the November and December FERC meetings, the PJM auction window, the Southeast Order 1920 filings), the Dominion GS-5, EIA outlook and GTC dates re-read and unchanged, and eight dated events added through May 2027",
+      "evidence": "data/refresh-2026-12-21: server/data/catalysts.json"
+    },
+    {
+      "dataset": "inference-prices",
+      "reviewed": "2026-12-21",
+      "outcome": "changed",
+      "scope": "Every listed price against the provider's official pricing page on 2026-12-21, with release dates from each provider's changelog: GPT-5.6 Sol back at its list price, GPT-6.3 Astra, GPT-6.2 Sol, Claude Fable 5.2, Gemini Carbon, Neon and Helium added, Gemini 4 Argon removed after Google deprecated it on 2026-12-01, trajectory and events extended; the other fourteen prices unchanged",
+      "evidence": "data/refresh-2026-12-21: server/data/inference-prices.json, change-log entries 2026-12-21-gpt-5-6-sol-promo-ended and 2026-12-21-gemini-flagship-carbon"
+    },
+    {
+      "dataset": "frontier-models",
+      "reviewed": "2026-12-21",
+      "outcome": "changed",
+      "scope": "Releases from 2026-10-31 to 2026-12-21 checked against each lab's own announcement, release notes or changelog; seven added (Claude Fable 5.2, Gemini Carbon, Qwen4-Max, GPT-6.2 Astra, GLM-5.4, MiniMax M4, GPT-6.3 Astra) with release facts only, no benchmark rows; no existing row changed and no existing benchmark row re-opened",
+      "evidence": "data/refresh-2026-12-21: server/data/frontier-models.json"
+    },
+    {
+      "dataset": "state-pages",
+      "reviewed": "2026-12-21",
+      "outcome": "changed",
+      "scope": "Every existing document, bill source and next-date link on the three state pages re-opened and found in place, with their rows unchanged; four documents added, each read in the original (Frederick County's proposed overlay map of December 7, the Virginia SCC's November 24 order for notice and comment in PUR-2026-00131, ERCOT's December 10 Batch Zero verification report and notice, and the Texas PUC's December 17 order in Project No. 58000, read from its opening description only); Texas's two December next dates removed as met, a January 12, 2027 Virginia comment deadline added. The scanned Frederick County order and letter were confirmed as the same files, not re-read line by line",
+      "evidence": "data/refresh-2026-12-21: server/data/state-pages.json"
+    },
+    {
+      "dataset": "clusters",
+      "reviewed": "2026-12-21",
+      "outcome": "changed",
+      "scope": "Company releases and filings from 2026-10-31 to 2026-12-21 for the largest tracked clusters and for new US campuses of 300 MW or more: Polaris Forge 2 first 25 MW ready for service per Applied Digital, Helios base load confirmed at 1.63 GW per Galaxy, the Cheyenne campus acquired by Google per Google and Crusoe, Oracle's announced completion of Abilene recorded without changing its figures, and two campuses added (STN Odessa, TeraWulf Muskie). Not a row-by-row review of all 243 clusters; Epoch calibrations were not re-run",
+      "evidence": "data/refresh-2026-12-21: server/data/clusters.json, change-log entry 2026-12-21-applied-digital-harwood-first-capacity"
     }
   ]
 }

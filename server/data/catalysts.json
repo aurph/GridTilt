@@ -115,7 +115,10 @@
     "category": "Infrastructure",
     "thesisImpact": "NRC staff target November 2026 for the final safety evaluation on Dow's four-unit Xe-100 project in Texas. The environmental assessment was issued May 18, 2026 and the mandatory hearing was held September 22. The permit decision date itself is listed as to be determined.",
     "tickers": [],
-    "sourceUrl": "https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/applicant-projects/long-mott"
+    "sourceUrl": "https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/applicant-projects/long-mott",
+    "status": "completed",
+    "outcome": "The NRC's project page marks the final safety evaluation as issued in October 2026. The NRC approved the construction permit for the four-unit Long Mott Generating Station on November 9, 2026, per DOE's Office of Nuclear Energy. The permit covers construction only; operating licenses need a separate application.",
+    "outcomeSource": "https://www.energy.gov/ne/articles/dow-x-energy-receive-construction-permit-advanced-nuclear-project-texas"
   },
   {
     "id": 19,
@@ -129,7 +132,10 @@
       "VST",
       "NRG"
     ],
-    "sourceUrl": "https://www.energy.gov/ceser/federal-power-act-section-202c-midcontinent-independent-system-operator-miso-order-no-202-1"
+    "sourceUrl": "https://www.energy.gov/ceser/federal-power-act-section-202c-midcontinent-independent-system-operator-miso-order-no-202-1",
+    "status": "completed",
+    "outcome": "DOE issued Order 202-26-51 on November 13, 2026. It keeps the Campbell plant available to operate from November 15, 2026 through February 12, 2027.",
+    "outcomeSource": "https://www.energy.gov/ceser/federal-power-act-section-202c-midcontinent-independent-system-operator-miso-order-no-202-2"
   },
   {
     "id": 20,
@@ -145,7 +151,10 @@
       "GEV",
       "ETN"
     ],
-    "sourceUrl": "https://www.pjm.com/-/media/DotCom/committees-groups/workshops/cllsco/2026/20261026/20261026-item-04---pjm-to-large-load-mc-consultation-notice.pdf"
+    "sourceUrl": "https://www.pjm.com/-/media/DotCom/committees-groups/workshops/cllsco/2026/20261026/20261026-item-04---pjm-to-large-load-mc-consultation-notice.pdf",
+    "status": "completed",
+    "outcome": "On November 16, 2026 PJM filed its Fast Energization Process and new transmission services proposal under section 205 (ER27-531), in response to the large-load show cause order and in partial compliance with the co-located load order, and a second filing on ride-through and operating requirements for large computational load (ER27-522). PJM asked for a 60-day comment period and a March 16, 2027 effective date for part of the first filing, and January 16, 2027 for the second. The PJM transmission owners filed rates and cost allocation separately (ER27-520). The other grid operators' responses were not reviewed here.",
+    "outcomeSource": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261118-el26-67-000-el25-49-000-et-al-ad24-11-000-el25-20-000-er26-1479-000-er26-3537-000.pdf"
   },
   {
     "id": 16,
@@ -159,7 +168,10 @@
       "AVGO",
       "VRT"
     ],
-    "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/default.aspx"
+    "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/default.aspx",
+    "status": "completed",
+    "outcome": "NVIDIA reported revenue of $115.8 billion for the quarter ended October 25, 2026, with Data Center revenue of $107.6 billion, up 110% from a year ago. It guided fourth-quarter revenue to $130.0 billion, plus or minus 3%.",
+    "outcomeSource": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
   },
   {
     "id": 21,
@@ -173,7 +185,10 @@
       "ETN",
       "PWR"
     ],
-    "sourceUrl": "https://www.ferc.gov/news-events/news/ferc-announces-2026-commission-meeting-schedule"
+    "sourceUrl": "https://www.ferc.gov/news-events/news/ferc-announces-2026-commission-meeting-schedule",
+    "status": "completed",
+    "outcome": "FERC's summaries of the November 19, 2026 meeting list no large-load, co-location or interconnection rule. Electric items included authorization for NIPSCO to buy energy and capacity from an affiliate to serve load growth, and a final rule on rehearing procedure (RM26-13).",
+    "outcomeSource": "https://www.ferc.gov/news-events/news/summaries-november-2026-commission-meeting"
   },
   {
     "id": 22,
@@ -185,7 +200,10 @@
     "tickers": [
       "CEG"
     ],
-    "sourceUrl": "https://www.energy.gov/ceser/federal-power-act-section-202c-pjm-interconnection-llc-pjm-order-no-202-26-40"
+    "sourceUrl": "https://www.energy.gov/ceser/federal-power-act-section-202c-pjm-interconnection-llc-pjm-order-no-202-26-40",
+    "status": "completed",
+    "outcome": "DOE issued Order 202-26-52 on November 20, 2026. It keeps Eddystone Units 3 and 4 available to operate from November 21, 2026 through February 18, 2027.",
+    "outcomeSource": "https://www.energy.gov/ceser/2026-doe-202c-orders"
   },
   {
     "id": 23,
@@ -201,7 +219,10 @@
       "NRG",
       "EXC"
     ],
-    "sourceUrl": "https://www.pjm.com/-/media/DotCom/markets-ops/large-load/large-load-registry-and-byonc-schedule.pdf"
+    "sourceUrl": "https://www.pjm.com/-/media/DotCom/markets-ops/large-load/large-load-registry-and-byonc-schedule.pdf",
+    "status": "completed",
+    "outcome": "PJM opened the bidding window on December 9, 2026 and closed it on December 15. PJM said results will be reported on December 22 after 4 p.m. Eastern.",
+    "outcomeSource": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/"
   },
   {
     "id": 10,
@@ -217,7 +238,10 @@
       "MTZ"
     ],
     "dateKind": "confirmed",
-    "sourceUrl": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260618-rm21-17-000.pdf"
+    "sourceUrl": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260618-rm21-17-000.pdf",
+    "status": "completed",
+    "outcome": "The Southeastern sponsors submitted their Order 1920 regional compliance filings on December 11, 2026 (Southern Companies in ER27-776), asking for a January 1, 2028 effective date. Their interregional compliance filing is due February 12, 2027.",
+    "outcomeSource": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5138&optimized=false"
   },
   {
     "id": 24,
@@ -231,7 +255,26 @@
       "ETN",
       "PWR"
     ],
-    "sourceUrl": "https://www.ferc.gov/news-events/news/ferc-announces-2026-commission-meeting-schedule"
+    "sourceUrl": "https://www.ferc.gov/news-events/news/ferc-announces-2026-commission-meeting-schedule",
+    "status": "completed",
+    "outcome": "FERC issued an order on rehearing, clarification and compliance in the PJM co-located load proceeding (EL25-49-003) and accepted PJM's third compliance filing. The meeting summaries list no order on PJM's November 16 large-load filings.",
+    "outcomeSource": "https://www.ferc.gov/news-events/news/summaries-december-2026-commission-meeting"
+  },
+  {
+    "id": 29,
+    "date": "2026-12-22",
+    "dateKind": "confirmed",
+    "title": "PJM 2029/2030 Base Residual Auction results",
+    "category": "Infrastructure",
+    "thesisImpact": "PJM reports the results of its capacity auction for the June 2029 to May 2030 delivery year on December 22 after 4 p.m. Eastern. The 2028/2029 auction cleared at the $325 per MW-day cap and came in 6,831 MW short of the reliability requirement. The result shows whether new supply is catching up with data center load.",
+    "tickers": [
+      "VST",
+      "CEG",
+      "TLN",
+      "NRG",
+      "EXC"
+    ],
+    "sourceUrl": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/"
   },
   {
     "id": 25,
@@ -261,6 +304,76 @@
     "sourceUrl": "https://www.eia.gov/outlooks/steo/release_schedule.php"
   },
   {
+    "id": 30,
+    "date": "2027-01-21",
+    "dateKind": "confirmed",
+    "title": "FERC January open meeting",
+    "category": "Regulatory",
+    "thesisImpact": "FERC's first scheduled open meeting of 2027. PJM's November 16 large-load filings are pending: the Fast Energization Process and new transmission services (ER27-531), for which PJM asked for a 60-day comment period, and ride-through requirements for large computational load (ER27-522), with a requested January 16, 2027 effective date.",
+    "tickers": [
+      "GEV",
+      "ETN",
+      "PWR"
+    ],
+    "sourceUrl": "https://www.ferc.gov/news-events/news/ferc-announces-2027-commission-meeting-schedule"
+  },
+  {
+    "id": 31,
+    "date": "2027-02-12",
+    "dateKind": "confirmed",
+    "title": "FERC Order 1920: interregional compliance filings due",
+    "category": "Regulatory",
+    "thesisImpact": "FERC's compliance schedule sets February 12, 2027 as the deadline for the interregional transmission coordination filings from MISO, SPP, the Southeast (SERTP and SCRTP), FRCC, and PJM for its coordination with SERTP and MISO. The rule remains on appeal in the Fourth Circuit.",
+    "tickers": [
+      "SO",
+      "DUK",
+      "GEV",
+      "PWR",
+      "MTZ"
+    ],
+    "sourceUrl": "https://www.ferc.gov/news-events/news/order-no-1920-compliance-filings-schedule"
+  },
+  {
+    "id": 32,
+    "date": "2027-02-12",
+    "dateKind": "confirmed",
+    "title": "DOE emergency order for the J.H. Campbell coal plant expires",
+    "category": "Policy",
+    "thesisImpact": "DOE Order 202-26-51, issued November 13, 2026, keeps the Campbell plant in Michigan available through February 12, 2027. It followed Order 202-26-39, which ran through November 14, 2026. Whether DOE renews it again shows how much aging capacity stays online to meet load growth.",
+    "tickers": [
+      "CEG",
+      "VST",
+      "NRG"
+    ],
+    "sourceUrl": "https://www.energy.gov/ceser/federal-power-act-section-202c-midcontinent-independent-system-operator-miso-order-no-202-2"
+  },
+  {
+    "id": 33,
+    "date": "2027-02-18",
+    "dateKind": "confirmed",
+    "title": "DOE emergency order for Eddystone Units 3 and 4 expires",
+    "category": "Policy",
+    "thesisImpact": "DOE Order 202-26-52, issued November 20, 2026, keeps Constellation's Eddystone units in Pennsylvania available through February 18, 2027. A further renewal would show PJM reliability gaps are still being handled outside the capacity market.",
+    "tickers": [
+      "CEG"
+    ],
+    "sourceUrl": "https://www.energy.gov/ceser/2026-doe-202c-orders"
+  },
+  {
+    "id": 34,
+    "date": "2027-02-18",
+    "dateKind": "confirmed",
+    "title": "FERC February open meeting",
+    "category": "Regulatory",
+    "thesisImpact": "FERC's scheduled February open meeting falls after the 60-day comment period PJM requested on its November 16 Fast Energization filing (ER27-531) and before the March 16, 2027 effective date PJM requested for part of it.",
+    "tickers": [
+      "GEV",
+      "ETN",
+      "PWR"
+    ],
+    "sourceUrl": "https://www.ferc.gov/news-events/news/ferc-announces-2027-commission-meeting-schedule"
+  },
+  {
     "id": 27,
     "date": "2027-03-15",
     "dateKind": "confirmed",
@@ -274,5 +387,35 @@
       "AVGO"
     ],
     "sourceUrl": "https://www.nvidia.com/en-zz/gtc/faq/"
+  },
+  {
+    "id": 35,
+    "date": "2027-03-18",
+    "dateKind": "confirmed",
+    "title": "FERC March open meeting",
+    "category": "Regulatory",
+    "thesisImpact": "FERC's scheduled March open meeting falls two days after March 16, 2027, the effective date PJM requested for part of its large-load Fast Energization filing (ER27-531).",
+    "tickers": [
+      "GEV",
+      "ETN",
+      "PWR"
+    ],
+    "sourceUrl": "https://www.ferc.gov/news-events/news/ferc-announces-2027-commission-meeting-schedule"
+  },
+  {
+    "id": 36,
+    "date": "2027-05-12",
+    "dateKind": "confirmed",
+    "title": "PJM 2030/2031 Base Residual Auction opens",
+    "category": "Infrastructure",
+    "thesisImpact": "PJM's schedule has the capacity auction for the 2030/2031 delivery year opening May 12, 2027, with planning parameters first posted February 1 and final on April 12. It is the next auction after the December 2026 one for 2029/2030.",
+    "tickers": [
+      "VST",
+      "CEG",
+      "TLN",
+      "NRG",
+      "EXC"
+    ],
+    "sourceUrl": "https://www.pjm.com/-/media/DotCom/markets-ops/large-load/large-load-registry-and-byonc-schedule.pdf"
   }
 ]

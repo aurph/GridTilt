@@ -321,6 +321,69 @@
         "source": "Party releases and SEC filings, Nov to Dec 2026",
         "url": "https://gridtilt.com/grid?tab=deals"
       }
+    },
+    {
+      "id": "2026-12-21-gpt-5-6-sol-promo-ended",
+      "kind": "update",
+      "entity": "inference-prices/gpt-5-6-sol",
+      "field": "GPT-5.6 Sol list price per million tokens",
+      "before": "$4 input, $20 output, promotional price listed as available at least through November 21, 2026",
+      "after": "$5 input, $30 output; the promotional price is no longer on the pricing page",
+      "source": "OpenAI API pricing page, read December 21, 2026",
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+      "sourceDate": "2026-12-21",
+      "reviewed": "2026-12-21",
+      "scope": "GPU Economics, the price of a token",
+      "rationale": "The registry was last checked on 2026-10-30, before the promotional window's stated minimum end. OpenAI's changelog carries no entry for the end of the promotion, so the change is dated to the day the page was read.",
+      "short": {
+        "label": "GPT-5.6 Sol API list price",
+        "before": "$4 in, $20 out per M tokens (promo)",
+        "after": "$5 in, $30 out per M tokens",
+        "source": "OpenAI API pricing page, Dec 21, 2026",
+        "url": "https://gridtilt.com/neocloud-intel?tab=economics"
+      }
+    },
+    {
+      "id": "2026-12-21-gemini-flagship-carbon",
+      "kind": "update",
+      "entity": "inference-prices/gemini-4-argon",
+      "field": "Google's flagship Gemini list price per million tokens",
+      "before": "Gemini 4 Argon at $2 input, $10 output through November 30, 2026",
+      "after": "Gemini Carbon at $4 input, $20 output; Gemini 4 Argon deprecated December 1, 2026 and routed to Carbon from December 15",
+      "source": "Gemini API changelog (Dec 1 and Dec 15, 2026 entries) and pricing page",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "sourceDate": "2026-12-01",
+      "reviewed": "2026-12-21",
+      "scope": "GPU Economics, the price of a token",
+      "rationale": "Google deprecated the listed flagship and its introductory price ended. The row now shows the model Google routes those requests to, at the standard rate both models share.",
+      "short": {
+        "label": "Google flagship Gemini API list price",
+        "before": "Argon: $2 in, $10 out per M tokens",
+        "after": "Carbon: $4 in, $20 out per M tokens",
+        "source": "Gemini API changelog, Dec 1, 2026",
+        "url": "https://gridtilt.com/neocloud-intel?tab=economics"
+      }
+    },
+    {
+      "id": "2026-12-21-applied-digital-harwood-first-capacity",
+      "kind": "update",
+      "entity": "clusters/applied-digital-harwood",
+      "field": "Rated power and status",
+      "before": "0 MW rated, construction",
+      "after": "25 MW critical IT ready for service (Applied Digital, Nov 24, 2026), operational",
+      "source": "Applied Digital press release, November 24, 2026",
+      "sourceUrl": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
+      "sourceDate": "2026-11-24",
+      "reviewed": "2026-12-21",
+      "scope": "Compute Frontier, Power Map AI Clusters view, cluster metrics",
+      "rationale": "The developer stated the first data hall at Polaris Forge 2 reached Ready for Service; the row had no live capacity.",
+      "short": {
+        "label": "Applied Digital Polaris Forge 2 (Harwood) rated power",
+        "before": "0 MW, under construction",
+        "after": "25 MW ready for service",
+        "source": "Applied Digital release, Nov 24, 2026",
+        "url": "https://gridtilt.com/compute-frontier/applied-digital-harwood"
+      }
     }
   ]
 }

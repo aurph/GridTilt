@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-10-30",
+  "asOf": "2026-12-21",
   "methodology": "Published on-demand API list prices for frontier text models, per million tokens, taken from each provider's official pricing page on the accessed date. Blended price assumes a 3-to-1 input-to-output token mix and is a comparison aid, not a quote. Prices are standard tier, no batch or cache discounts, and the short-context or small-prompt tier where a provider prices by prompt size. Models are a curated cross-section of each lab's flagship, mid, and efficient tiers, not the full catalog. Time-limited prices are shown as listed on the accessed date, with the end date in the note.",
   "blendRatioInput": 3,
   "blendRatioOutput": 1,
@@ -9,25 +9,29 @@
     { "id": "google", "name": "Google", "color": "#22D3EE" }
   ],
   "sources": [
-    { "id": "openai-pricing", "publisher": "OpenAI", "title": "API Pricing", "url": "https://developers.openai.com/api/docs/pricing", "publishedAt": "2026-10-30", "accessedAt": "2026-10-30", "locator": "Flagship text models, standard, up to 272K input tokens: gpt-6-astra, gpt-6.1-sol, gpt-6.1-terra, gpt-6-luna, gpt-5.6-sol, gpt-5.6-terra, gpt-5.6-luna" },
-    { "id": "openai-changelog", "publisher": "OpenAI", "title": "API changelog", "url": "https://developers.openai.com/api/docs/changelog", "publishedAt": "2026-10-30", "accessedAt": "2026-10-30", "locator": "2026-08-21 GPT-5.6 Sol promotional price; 2026-09-03 GPT-6 Astra; 2026-09-22 GPT-6 Sol and Luna; 2026-09-29 GPT-6.1 Sol; 2026-10-26 GPT-6.1 Terra" },
+    { "id": "openai-pricing", "publisher": "OpenAI", "title": "API Pricing", "url": "https://developers.openai.com/api/docs/pricing", "publishedAt": "2026-12-21", "accessedAt": "2026-12-21", "locator": "Text models, standard, up to 272K input tokens. Flagship table: gpt-6.3-astra, gpt-6.2-sol, gpt-6.1-terra, gpt-6-luna. All models table: gpt-6-astra, gpt-6.1-sol, gpt-5.6-sol, gpt-5.6-terra, gpt-5.6-luna" },
+    { "id": "openai-changelog", "publisher": "OpenAI", "title": "API changelog", "url": "https://developers.openai.com/api/docs/changelog", "publishedAt": "2026-12-18", "accessedAt": "2026-12-21", "locator": "2026-08-21 GPT-5.6 Sol promotional price; 2026-09-03 GPT-6 Astra; 2026-09-22 GPT-6 Sol and Luna; 2026-09-29 GPT-6.1 Sol; 2026-10-26 GPT-6.1 Terra; 2026-11-17 GPT-6.2 Astra and GPT-6.2 Sol; 2026-12-11 GPT-6.3 Astra" },
     { "id": "openai-luna-cut", "publisher": "Sam Altman, OpenAI", "title": "API price cut announcement", "url": "https://x.com/sama/status/2082880720989532597", "publishedAt": "2026-07-30", "accessedAt": "2026-07-30", "locator": "80% cut to GPT-5.6 Luna to $0.20/$1.20; 20% cut to Terra to $2/$12" },
-    { "id": "anthropic-pricing", "publisher": "Anthropic", "title": "Pricing", "url": "https://platform.claude.com/docs/en/about-claude/pricing", "publishedAt": "2026-10-30", "accessedAt": "2026-10-30", "locator": "Model pricing table: Fable 5.1, Opus 5.5, Opus 4.8, Sonnet 5.5, Sonnet 5 (footnote 3), Haiku 5.5 (prompts up to 100,000 tokens), Haiku 4.5" },
-    { "id": "google-pricing", "publisher": "Google", "title": "Gemini API Pricing", "url": "https://ai.google.dev/gemini-api/docs/pricing", "publishedAt": "2026-10-28", "accessedAt": "2026-10-30", "locator": "Standard paid tier, text: Gemini 4 Argon (through Nov 30, 2026), 3.1 Pro (prompts up to 200k), 3.8 Flash (through Dec 31, 2026), 3.1 Flash-Lite, 3.5 Flash-Lite" },
-    { "id": "google-changelog", "publisher": "Google", "title": "Gemini API changelog", "url": "https://ai.google.dev/gemini-api/docs/changelog", "publishedAt": "2026-10-28", "accessedAt": "2026-10-30", "locator": "2026-10-08: gemini-3.5-flash deprecated, requests routed to gemini-3.6-flash" },
+    { "id": "anthropic-pricing", "publisher": "Anthropic", "title": "Pricing", "url": "https://platform.claude.com/docs/en/about-claude/pricing", "publishedAt": "2026-12-21", "accessedAt": "2026-12-21", "locator": "Model pricing table: Fable 5.2, Fable 5.1, Opus 5.5, Opus 4.8, Sonnet 5.5, Sonnet 5 (footnote 3), Haiku 5.5 (prompts up to 100,000 tokens), Haiku 4.5" },
+    { "id": "anthropic-release-notes", "publisher": "Anthropic", "title": "Claude Platform release notes", "url": "https://platform.claude.com/docs/en/release-notes/overview", "publishedAt": "2026-12-21", "accessedAt": "2026-12-21", "locator": "November 9, 2026: Claude Fable 5.2 launched at $8 per MTok input and $40 per MTok output" },
+    { "id": "google-pricing", "publisher": "Google", "title": "Gemini API Pricing", "url": "https://ai.google.dev/gemini-api/docs/pricing", "publishedAt": "2026-12-21", "accessedAt": "2026-12-21", "locator": "Standard paid tier, text: Gemini Carbon, Gemini Neon, Gemini Helium, 3.1 Pro Preview (prompts up to 200k), 3.8 Flash (through Dec 31, 2026), 3.1 Flash-Lite, 3.5 Flash-Lite" },
+    { "id": "google-changelog", "publisher": "Google", "title": "Gemini API changelog", "url": "https://ai.google.dev/gemini-api/docs/changelog", "publishedAt": "2026-12-18", "accessedAt": "2026-12-21", "locator": "2026-10-08: gemini-3.5-flash deprecated, requests routed to gemini-3.6-flash; 2026-11-10 Gemini Carbon; 2026-11-18 Gemini Neon; 2026-12-01 and 2026-12-15 gemini-4-argon deprecated and routed to gemini-4-carbon; 2026-12-18 Gemini Helium" },
     { "id": "wb-openai-2023-03", "publisher": "OpenAI via Internet Archive", "title": "OpenAI pricing, captured 2023-03-14", "url": "https://web.archive.org/web/20230314074145/https://openai.com/pricing", "publishedAt": "2023-03-14", "accessedAt": "2026-07-31", "locator": "GPT-4 8K: $0.03/1K input ($30/M)" },
     { "id": "wb-openai-2023-11", "publisher": "OpenAI via Internet Archive", "title": "OpenAI pricing, captured 2023-11-07", "url": "https://web.archive.org/web/20231107002212/https://openai.com/pricing", "publishedAt": "2023-11-07", "accessedAt": "2026-07-31", "locator": "GPT-4 Turbo: $0.01/1K input ($10/M)" },
     { "id": "wb-openai-2024-05", "publisher": "OpenAI via Internet Archive", "title": "OpenAI API pricing, captured 2024-05-14", "url": "https://web.archive.org/web/20240514201030/https://openai.com/api/pricing/", "publishedAt": "2024-05-14", "accessedAt": "2026-07-31", "locator": "GPT-4o: $5/M input" },
     { "id": "wb-openai-2024-08", "publisher": "OpenAI via Internet Archive", "title": "OpenAI API pricing, captured 2024-08-01", "url": "https://web.archive.org/web/20240801072308/https://openai.com/api/pricing/", "publishedAt": "2024-08-01", "accessedAt": "2026-07-31", "locator": "GPT-4o mini: $0.15/M input" }
   ],
   "models": [
+    { "id": "gpt-6-3-astra", "labId": "openai", "name": "GPT-6.3 Astra", "tier": "flagship", "inputPerMTok": 8, "outputPerMTok": 40, "sourceId": "openai-pricing", "note": "Released 2026-12-11. Prompts up to 272K tokens; $16/$60 above that" },
     { "id": "gpt-6-astra", "labId": "openai", "name": "GPT-6 Astra", "tier": "flagship", "inputPerMTok": 10, "outputPerMTok": 50, "sourceId": "openai-pricing", "note": "Prompts up to 272K tokens; $20/$75 above that" },
-    { "id": "gpt-5-6-sol", "labId": "openai", "name": "GPT-5.6 Sol", "tier": "flagship", "inputPerMTok": 4, "outputPerMTok": 20, "sourceId": "openai-pricing", "note": "Promotional price since 2026-08-21, listed as available at least through 2026-11-21; was $5/$30" },
+    { "id": "gpt-5-6-sol", "labId": "openai", "name": "GPT-5.6 Sol", "tier": "flagship", "inputPerMTok": 5, "outputPerMTok": 30, "sourceId": "openai-pricing", "note": "Listed at $5/$30 on 2026-12-21; the $4/$20 promotional price listed from 2026-08-21 is no longer on the pricing page" },
+    { "id": "gpt-6-2-sol", "labId": "openai", "name": "GPT-6.2 Sol", "tier": "mid", "inputPerMTok": 2, "outputPerMTok": 10, "sourceId": "openai-pricing", "note": "Released 2026-11-17" },
     { "id": "gpt-6-1-sol", "labId": "openai", "name": "GPT-6.1 Sol", "tier": "mid", "inputPerMTok": 2, "outputPerMTok": 10, "sourceId": "openai-pricing" },
     { "id": "gpt-5-6-terra", "labId": "openai", "name": "GPT-5.6 Terra", "tier": "mid", "inputPerMTok": 2, "outputPerMTok": 12, "sourceId": "openai-pricing" },
     { "id": "gpt-6-1-terra", "labId": "openai", "name": "GPT-6.1 Terra", "tier": "efficient", "inputPerMTok": 1, "outputPerMTok": 5, "sourceId": "openai-pricing" },
     { "id": "gpt-6-luna", "labId": "openai", "name": "GPT-6 Luna", "tier": "efficient", "inputPerMTok": 0.1, "outputPerMTok": 0.5, "sourceId": "openai-pricing" },
     { "id": "gpt-5-6-luna", "labId": "openai", "name": "GPT-5.6 Luna", "tier": "efficient", "inputPerMTok": 0.2, "outputPerMTok": 1.2, "sourceId": "openai-pricing", "note": "Cut 80% on 2026-07-30" },
+    { "id": "claude-fable-5-2", "labId": "anthropic", "name": "Claude Fable 5.2", "tier": "flagship", "inputPerMTok": 8, "outputPerMTok": 40, "sourceId": "anthropic-pricing", "note": "Launched 2026-11-09" },
     { "id": "claude-fable-5-1", "labId": "anthropic", "name": "Claude Fable 5.1", "tier": "flagship", "inputPerMTok": 10, "outputPerMTok": 50, "sourceId": "anthropic-pricing" },
     { "id": "claude-opus-5-5", "labId": "anthropic", "name": "Claude Opus 5.5", "tier": "flagship", "inputPerMTok": 4, "outputPerMTok": 20, "sourceId": "anthropic-pricing" },
     { "id": "claude-opus-4-8", "labId": "anthropic", "name": "Claude Opus 4.8", "tier": "flagship", "inputPerMTok": 5, "outputPerMTok": 25, "sourceId": "anthropic-pricing" },
@@ -35,15 +39,17 @@
     { "id": "claude-sonnet-5", "labId": "anthropic", "name": "Claude Sonnet 5", "tier": "mid", "inputPerMTok": 2, "outputPerMTok": 10, "sourceId": "anthropic-pricing", "note": "The launch price of $2/$10 is now the standard price; the increase to $3/$15 planned for 2026-09-01 did not occur" },
     { "id": "claude-haiku-5-5", "labId": "anthropic", "name": "Claude Haiku 5.5", "tier": "efficient", "inputPerMTok": 0.1, "outputPerMTok": 0.5, "sourceId": "anthropic-pricing", "note": "Prompts up to 100,000 tokens; $0.50/$2.50 above that" },
     { "id": "claude-haiku-4-5", "labId": "anthropic", "name": "Claude Haiku 4.5", "tier": "efficient", "inputPerMTok": 1, "outputPerMTok": 5, "sourceId": "anthropic-pricing" },
-    { "id": "gemini-4-argon", "labId": "google", "name": "Gemini 4 Argon", "tier": "flagship", "inputPerMTok": 2, "outputPerMTok": 10, "sourceId": "google-pricing", "note": "Listed price through 2026-11-30; $4/$20 from 2026-12-01" },
-    { "id": "gemini-3-1-pro", "labId": "google", "name": "Gemini 3.1 Pro", "tier": "flagship", "inputPerMTok": 2, "outputPerMTok": 12, "sourceId": "google-pricing", "note": "Standard tier, prompts up to 200k tokens; $4/$18 above that" },
+    { "id": "gemini-4-carbon", "labId": "google", "name": "Gemini Carbon", "tier": "flagship", "inputPerMTok": 4, "outputPerMTok": 20, "sourceId": "google-pricing", "note": "Released 2026-11-10 at an introductory $2/$10 through 2026-11-30. Replaces Gemini 4 Argon, deprecated 2026-12-01 and routed to Carbon from 2026-12-15" },
+    { "id": "gemini-4-neon", "labId": "google", "name": "Gemini Neon", "tier": "mid", "inputPerMTok": 3, "outputPerMTok": 15, "sourceId": "google-pricing", "note": "Released 2026-11-18" },
+    { "id": "gemini-helium", "labId": "google", "name": "Gemini Helium", "tier": "mid", "inputPerMTok": 1.5, "outputPerMTok": 7.5, "sourceId": "google-pricing", "note": "Released 2026-12-18, succeeding Gemini Hydrogen at the same price" },
+    { "id": "gemini-3-1-pro", "labId": "google", "name": "Gemini 3.1 Pro Preview", "tier": "flagship", "inputPerMTok": 2, "outputPerMTok": 12, "sourceId": "google-pricing", "note": "Standard tier, prompts up to 200k tokens; $4/$18 above that" },
     { "id": "gemini-3-8-flash", "labId": "google", "name": "Gemini 3.8 Flash", "tier": "mid", "inputPerMTok": 0.75, "outputPerMTok": 3.75, "sourceId": "google-pricing", "note": "Listed price through 2026-12-31; $1.50/$7.50 from 2027-01-01. Replaces Gemini 3.5 Flash, deprecated 2026-10-08" },
     { "id": "gemini-3-1-flash-lite", "labId": "google", "name": "Gemini 3.1 Flash-Lite", "tier": "efficient", "inputPerMTok": 0.25, "outputPerMTok": 1.5, "sourceId": "google-pricing" },
     { "id": "gemini-3-5-flash-lite", "labId": "google", "name": "Gemini 3.5 Flash-Lite", "tier": "efficient", "inputPerMTok": 0.3, "outputPerMTok": 2.5, "sourceId": "google-pricing" }
   ],
   "trajectory": {
     "metric": "OpenAI list price at milestone release, input tokens, USD per million",
-    "note": "Milestone releases, not every model. Historical points are the price on the cited date captured from OpenAI's pricing page via the Internet Archive; the 2026 points are the current pricing page, with release dates from OpenAI's API changelog. Input price shown; output tokens fell on a similar path. GPT-6 Astra is the first flagship since GPT-4 Turbo to list above its predecessor.",
+    "note": "Milestone releases, not every model. Historical points are the price on the cited date captured from OpenAI's pricing page via the Internet Archive; the 2026 points are the current pricing page, with release dates from OpenAI's API changelog. Input price shown; output tokens fell on a similar path. GPT-6 Astra is the first flagship since GPT-4 Turbo to list above its predecessor; GPT-6.3 Astra lists below it.",
     "points": [
       { "id": "traj-gpt-4", "name": "GPT-4", "tier": "flagship", "date": "2023-03-14", "inputPerMTok": 30, "sourceId": "wb-openai-2023-03" },
       { "id": "traj-gpt-4-turbo", "name": "GPT-4 Turbo", "tier": "flagship", "date": "2023-11-06", "inputPerMTok": 10, "sourceId": "wb-openai-2023-11" },
@@ -52,7 +58,8 @@
       { "id": "traj-gpt-5-6-sol", "name": "GPT-5.6 Sol", "tier": "flagship", "date": "2026-07-30", "inputPerMTok": 5, "sourceId": "openai-pricing" },
       { "id": "traj-gpt-5-6-luna", "name": "GPT-5.6 Luna", "tier": "efficient", "date": "2026-07-30", "inputPerMTok": 0.2, "sourceId": "openai-pricing" },
       { "id": "traj-gpt-6-astra", "name": "GPT-6 Astra", "tier": "flagship", "date": "2026-09-03", "inputPerMTok": 10, "sourceId": "openai-changelog" },
-      { "id": "traj-gpt-6-luna", "name": "GPT-6 Luna", "tier": "efficient", "date": "2026-09-22", "inputPerMTok": 0.1, "sourceId": "openai-changelog" }
+      { "id": "traj-gpt-6-luna", "name": "GPT-6 Luna", "tier": "efficient", "date": "2026-09-22", "inputPerMTok": 0.1, "sourceId": "openai-changelog" },
+      { "id": "traj-gpt-6-3-astra", "name": "GPT-6.3 Astra", "tier": "flagship", "date": "2026-12-11", "inputPerMTok": 8, "sourceId": "openai-changelog" }
     ]
   },
   "events": [
@@ -60,6 +67,11 @@
     { "id": "sol-promo-2026-08-21", "date": "2026-08-21", "headline": "OpenAI moved GPT-5.6 Sol to a promotional $4 and $20 per M tokens, from $5 and $30, listed as available at least through November 21, 2026.", "sourceIds": ["openai-changelog", "openai-pricing"] },
     { "id": "gpt-6-astra-2026-09-03", "date": "2026-09-03", "headline": "OpenAI listed GPT-6 Astra at $10 and $50 per M tokens, double the GPT-5.6 Sol list price it succeeded.", "sourceIds": ["openai-changelog", "openai-pricing"] },
     { "id": "gemini-3-5-flash-deprecated-2026-10-08", "date": "2026-10-08", "headline": "Google deprecated Gemini 3.5 Flash and routes its requests to Gemini 3.6 Flash; the 3.6 and 3.8 Flash list price is $0.75 and $3.75 through December 31, 2026.", "sourceIds": ["google-changelog", "google-pricing"] },
-    { "id": "gemini-4-argon-2026-10-13", "date": "2026-10-13", "headline": "Google listed Gemini 4 Argon at $2 and $10 per M tokens through November 30, 2026, rising to $4 and $20 on December 1.", "sourceIds": ["google-pricing"] }
+    { "id": "gemini-4-argon-2026-10-13", "date": "2026-10-13", "headline": "Google listed Gemini 4 Argon at $2 and $10 per M tokens through November 30, 2026, rising to $4 and $20 on December 1.", "sourceIds": ["google-pricing"] },
+    { "id": "claude-fable-5-2-2026-11-09", "date": "2026-11-09", "headline": "Anthropic launched Claude Fable 5.2 at $8 and $40 per M tokens, below the $10 and $50 listed for Fable 5.1.", "sourceIds": ["anthropic-release-notes", "anthropic-pricing"] },
+    { "id": "gemini-carbon-2026-11-10", "date": "2026-11-10", "headline": "Google released Gemini Carbon at an introductory $2 and $10 per M tokens through November 30, 2026.", "sourceIds": ["google-changelog"] },
+    { "id": "gpt-6-2-2026-11-17", "date": "2026-11-17", "headline": "OpenAI released GPT-6.2 Astra and GPT-6.2 Sol, listed at $8 and $40 and at $2 and $10 per M tokens.", "sourceIds": ["openai-changelog", "openai-pricing"] },
+    { "id": "gemini-4-argon-deprecated-2026-12-01", "date": "2026-12-01", "headline": "Google deprecated Gemini 4 Argon and routes its requests to Gemini Carbon from December 15; both list at $4 and $20 per M tokens.", "sourceIds": ["google-changelog", "google-pricing"] },
+    { "id": "gpt-6-3-astra-2026-12-11", "date": "2026-12-11", "headline": "OpenAI released GPT-6.3 Astra at $8 and $40 per M tokens, below the $10 and $50 listed for GPT-6 Astra.", "sourceIds": ["openai-changelog", "openai-pricing"] }
   ]
 }
