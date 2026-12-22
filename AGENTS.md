@@ -75,7 +75,8 @@ by server/timeline.ts (/api/timeline) from stored files only; filters live in th
 (client/src/lib/timeline-filters.ts). An event exists only where its record carries a real
 YYYY-MM-DD: deal and cluster rows with a sourced `announced` (see section 4), frontier model
 release dates, research post dates, state-page documents and next dates, token price points,
-change-log corrections, and Yahoo earnings dates Yahoo marks confirmed (estimates are listed
+change-log entries (kind "update" is an Update event, kind "correction" a Correction; an update
+is never titled or typed as a correction), and Yahoo earnings dates Yahoo marks confirmed (estimates are listed
 apart, never as events). GPU price milestones read the RunPod/Vast history, so they stay off
 unless GPU_LIVE_SWEEP_ENABLED records written permission. Titles are templates; never generate
 them. Reverse links: deals tab ?deal=<id>, cluster pages and the catalyst detail link to

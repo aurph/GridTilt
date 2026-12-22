@@ -264,10 +264,41 @@ test("research, state and correction events", () => {
     changes: [{ id: "c1", kind: "correction", reviewed: "2026-09-29", sourceUrl: "https://nerc.com/x", short: { label: "MISO margin", before: "13.4%", after: "11.0%", url: "https://gridtilt.com/overview" } }],
   });
   assert.equal(fix.title, "Correction: MISO margin");
+  assert.deepEqual([fix.id, fix.eventType, fix.dateBasis, fix.recordKey], ["correction:c1", "correction", "corrected", "correction:c1"]);
   assert.equal(fix.description, "Was 13.4%. Now 11.0%.");
   assert.equal(fix.sourceUrl, "/overview");
   assert.equal(inAppPath("https://gridtilt.com/analyze?tab=scenario"), "/analyze?tab=scenario");
   assert.equal(inAppPath("https://evil.example/gridtilt.com/x"), null);
+});
+
+test("a change-log update is an Update, never a correction", () => {
+  const short = { label: "Signed AI power agreements tracked", before: "44", after: "47", url: "https://gridtilt.com/grid?tab=deals" };
+  const events = buildCorrectionEvents({
+    changes: [
+      { id: "u1", kind: "update", reviewed: "2026-11-19", sourceUrl: "https://example.com/x", short },
+      { id: "n1", kind: "checked-no-change", reviewed: "2026-11-19", short },
+      { id: "x1", kind: "something-else", reviewed: "2026-11-19", short },
+    ],
+  });
+  assert.equal(events.length, 1, "only update and correction entries become events");
+  const [e] = events;
+  assert.equal(e.title, "Update: Signed AI power agreements tracked");
+  assert.deepEqual([e.id, e.eventType, e.dateBasis, e.recordKey], ["update:u1", "update", "updated", "update:u1"]);
+  assert.equal(e.description, "Was 44. Now 47.");
+  assert.ok(!/correct/i.test(JSON.stringify(e)), "nothing about an update says correction");
+});
+
+test("the stored change log: every update entry is an Update event", () => {
+  const root = JSON.parse(readFileSync(join(process.cwd(), "server", "data", "change-log.json"), "utf-8"));
+  const kinds = new Map<string, string>(root.changes.map((c: { id: string; kind: string }) => [c.id, c.kind]));
+  const events = buildCorrectionEvents(root);
+  assert.ok(events.some((e) => e.id === "update:2026-11-19-power-deals-november-refresh"));
+  for (const e of events) {
+    const kind = kinds.get(e.id.slice(e.id.indexOf(":") + 1));
+    assert.equal(e.eventType, kind, e.id);
+    assert.equal(e.title.startsWith("Correction:"), kind === "correction", e.id);
+    assert.equal(e.title.startsWith("Update:"), kind === "update", e.id);
+  }
 });
 
 test("tickersFor matches whole names to tracked tickers only", () => {

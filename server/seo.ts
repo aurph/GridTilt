@@ -134,7 +134,7 @@ const STATIC_PAGES: Record<string, { title: string; description: string; slug: s
   },
   "/grid?tab=timeline": {
     title: "Timeline: Power Deals, Clusters and Grid Events by Date | GridTilt",
-    description: "Dated events from GridTilt's datasets in one feed: power agreements, compute cluster announcements, confirmed earnings dates, state actions, model releases and published corrections, each linked to its source.",
+    description: "Dated events from GridTilt's datasets in one feed: power agreements, compute cluster announcements, confirmed earnings dates, state actions, model releases, data updates and corrections, each linked to its source.",
     slug: "timeline",
   },
   "/data-status": {
