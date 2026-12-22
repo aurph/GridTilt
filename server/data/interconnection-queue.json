@@ -1,9 +1,9 @@
 {
-  "lastRefreshed": "2026-11-19",
-  "lastChecked": "2026-11-19",
+  "lastRefreshed": "2026-12-22",
+  "lastChecked": "2026-12-22",
   "headline": {
-    "trackedProjects": 83,
-    "trackedCapacityGW": 98.8,
+    "trackedProjects": 93,
+    "trackedCapacityGW": 108.6,
     "queueOverallGW": 2061,
     "queueOverallProjects": 8244,
     "medianWaitMonths": 61,
@@ -351,16 +351,17 @@
       "state": "TX",
       "status": "active",
       "category": "load",
-      "expectedOnline": "Full buildout ~Q4 2026",
+      "expectedOnline": "Completed (Oracle, December 14, 2026)",
       "offtaker": null,
       "dcRelevant": true,
       "sources": [
         "OpenAI press",
         "Tom's Hardware",
         "DCD",
-        "Epoch AI"
+        "Epoch AI",
+        "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
       ],
-      "notes": "4 of 8 buildings operational (~421 MW IT live) as of May 2026, missing the mid-2026 completion target; full buildout projected ~Nov 2026. The planned 600 MW expansion beyond 1.2 GW was scrapped in March 2026. 450,000 GB200s was the announced target, not current deployment. Powered by onsite gas + fuel cells."
+      "notes": "4 of 8 buildings operational (~421 MW IT live) as of May 2026, missing the mid-2026 completion target; full buildout projected ~Nov 2026. The planned 600 MW expansion beyond 1.2 GW was scrapped in March 2026. 450,000 GB200s was the announced target, not current deployment. Powered by onsite gas + fuel cells. Oracle's December 14, 2026 results release (8-K exhibit) announced the completion of its gigawatt-scale AI datacenter campus in Abilene, ahead of schedule. The release gives no megawatt figure."
     },
     {
       "id": "stargate-additional-sites",
@@ -447,7 +448,8 @@
       "sources": [
         "Meta press",
         "Indianapolis Star",
-        "Meta Newsroom Feb 2026"
+        "Meta Newsroom Feb 2026",
+        "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/"
       ],
       "notes": "$10B+ campus, 13 buildings (10 data centers) delivering one gigawatt when fully operational; groundbreaking Feb 2026, ~4,000 peak construction jobs. The 1 GW is total campus capacity; Meta has not broken out critical IT load."
     },
@@ -486,7 +488,8 @@
       "sources": [
         "Microsoft press",
         "DCD",
-        "Microsoft Source June 2026"
+        "Microsoft Source June 2026",
+        "https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/"
       ],
       "notes": "Facility 1 came online April 2026 (six weeks early); Microsoft declared it fully operational June 23, 2026, running OpenAI training on hundreds of thousands of GB200s. Microsoft discloses no MW (third-party estimates put facility 1 near ~300 MW critical IT; the prior 1,100 MW figure was unsupported). Program: a second $4B facility targets 2028, two further campuses approved Jan 2026, with Microsoft describing a path toward ~2 GW at Mt Pleasant."
     },
@@ -601,22 +604,24 @@
     },
     {
       "id": "applied-digital-delta-forge",
-      "projectName": "Delta Forge 1 (Applied Digital)",
+      "projectName": "Delta Forge 1 (Applied Digital, Boyce, LA)",
       "sponsor": "Applied Digital",
       "capacityMW": 300,
       "type": "load",
       "iso": "TBD",
-      "state": "US (undisclosed)",
+      "state": "LA",
       "status": "active",
       "category": "load",
-      "expectedOnline": "2026",
-      "offtaker": "Undisclosed hyperscaler (15-year, $7.5B)",
+      "expectedOnline": "Mid 2027 to first half of 2028",
+      "offtaker": "Meta subsidiary (15-year leases, $7.5B)",
       "dcRelevant": true,
       "sources": [
         "Applied Digital 8-K Apr 2026",
-        "https://ir.applieddigital.com/news-events/press-releases/detail/149/"
+        "https://ir.applieddigital.com/news-events/press-releases/detail/149/",
+        "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/form8-k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apldpresentation11232026.htm"
       ],
-      "notes": "300 MW critical IT on a 430 MW AI Factory campus for a US investment-grade hyperscaler (~$7.5B over ~15 years, April 2026); initial operations anticipated mid-2027. Applied Digital has not disclosed the state. A further 210 MW lease at Delta Forge 2 was announced June 8, 2026.",
+      "notes": "300 MW critical IT on a 430 MW AI Factory campus (two leases, about $7.5B over about 15 years, April 2026). Applied Digital's December 7, 2026 8-K places the campus in Boyce, Louisiana and says it is leased to a subsidiary of Meta Platforms; earlier filings named only a high investment-grade hyperscaler and no state. The 8-K covers notes to fund a 150 MW (critical IT load) building there. Applied Digital's November 23, 2026 presentation gives delivery dates of mid 2027 and the first half of 2028. A further 210 MW lease at Delta Forge 2 was announced June 8, 2026.",
       "announced": "2026-04-23",
       "announcedSource": "https://ir.applieddigital.com/news-events/press-releases/detail/149/"
     },
@@ -635,7 +640,8 @@
       "dcRelevant": true,
       "sources": [
         "Galaxy 424B3 filings",
-        "Galaxy press Jan 2026"
+        "Galaxy press Jan 2026",
+        "https://www.galaxy.com/newsroom/secures-ercot-approval-at-helios-data-center"
       ],
       "notes": "~833 MW of CoreWeave leases at Helios; a further 830 MW ERCOT approval (Jan 2026) doubled total approved+contracted capacity past 1.6 GW, with the new tranche positioned as multi-tenant runway rather than leased to CoreWeave. First CoreWeave phase delivering from early 2026."
     },
@@ -746,7 +752,9 @@
       "dcRelevant": true,
       "sources": [
         "Chevron press 2025",
-        "Chevron press June 2026"
+        "Chevron press June 2026",
+        "https://www.chevron.com/newsroom/2025/q1/power-solutions-for-us-data-centers",
+        "https://www.chevron.com/newsroom/2026/q2/chevron-signs-20-year-power-agreement-with-microsoft-for-west-texas-data-center"
       ],
       "notes": "Multi-GW co-located power+datacenter venture (Chevron, GE Vernova, Engine No. 1). First named offtake: Microsoft's 20-year Project Kilby PPA at Pecos, TX (June 2026), tracked separately; recategorized as a program aggregate to avoid double counting."
     },
@@ -886,7 +894,8 @@
       "sources": [
         "Georgia Power",
         "Bechtel",
-        "Georgia Power plant page"
+        "Georgia Power plant page",
+        "https://www.georgiapower.com/about/energy/plants/plant-vogtle.html"
       ],
       "notes": "Only new large US reactors completed in decades (~2,234 MW combined per Georgia Power; Unit 3 COD July 2023, Unit 4 April 2024). Underpins Southeast DC growth."
     },
@@ -900,16 +909,17 @@
       "state": "VA",
       "status": "active",
       "category": "aggregate",
-      "expectedOnline": "Pending regulatory approval",
+      "expectedOnline": "Virginia SCC final order due January 11, 2027",
       "offtaker": null,
       "dcRelevant": true,
       "sources": [
         "CNBC May 2026",
         "Fortune",
         "NextEra press May 2026",
-        "Dominion merger page"
+        "Dominion merger page",
+        "https://www.scc.virginia.gov/about-the-scc/dominion-nextera-merger-updates/"
       ],
-      "notes": "~$67B all-stock combination announced May 18, 2026 (0.8138 NEE per D share), billed as creating the world's largest regulated electric utility (~10M customers), explicitly motivated by data center demand. FERC and state applications filed July 15, 2026; Virginia SCC evidentiary hearings begin Nov 17, 2026; expected close 2H 2027."
+      "notes": "~$67B all-stock combination announced May 18, 2026 (0.8138 NEE per D share), billed as creating the world's largest regulated electric utility (~10M customers), explicitly motivated by data center demand. FERC and state applications filed July 15, 2026; The Virginia SCC's schedule (page updated December 8, 2026) set the evidentiary hearing for November 17 to 24, 2026 and lists a final order due January 11, 2027; expected close 2H 2027."
     },
     {
       "id": "pjm-transition-cycle-1",
@@ -928,7 +938,9 @@
         "PJM Inside Lines",
         "Utility Dive Apr 2026",
         "PJM news release Apr 2026",
-        "PJM Inside Lines Aug 2026"
+        "PJM Inside Lines Aug 2026",
+        "https://insidelines.pjm.com/over-800-new-generation-projects-seek-to-connect-under-pjms-reformed-process/",
+        "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260803-over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process.pdf"
       ],
       "notes": "811 projects totaling 220 GW submitted to Cycle 1 of PJM's reformed first-ready-first-served process (window closed April 2026): gas 105.8 / storage 66.5 / nuclear 17.9 / solar 14.8 / solar+storage 8.9 / wind 4.7 GW. After validation, 715 projects (201.5 GW) were accepted for study (Aug 2026); studies complete ~2028. The prior 258 GW figure contradicted PJM's own release."
     },
@@ -948,9 +960,10 @@
       "sources": [
         "Latitude Media",
         "ERCOT monthly ops",
-        "ERCOT Senate deck July 2026"
+        "ERCOT Senate deck July 2026",
+        "https://www.ercot.com/files/docs/2026/07/29/ERCOT-Senate-July-29-Panel-1-Assessing-The-Grid.pdf"
       ],
-      "notes": "~474 GW of large loads seeking interconnection as of June 2026, ~90% data centers (per ERCOT Senate testimony July 2026) — roughly double the late-2025 figure. ~205 GW eligible for the SB6 'Batch Zero' interconnection study beginning ~Sept 2026."
+      "notes": "~474 GW of large loads seeking interconnection as of June 2026, ~90% data centers (per ERCOT Senate testimony July 2026), roughly double the late-2025 figure. ~205 GW eligible for the SB6 'Batch Zero' interconnection study beginning ~Sept 2026."
     },
     {
       "id": "ercot-generation",
@@ -967,7 +980,8 @@
       "dcRelevant": false,
       "sources": [
         "ERCOT monthly ops Nov-Dec 2025",
-        "ERCOT Senate deck July 2026"
+        "ERCOT Senate deck July 2026",
+        "https://www.ercot.com/files/docs/2026/07/29/ERCOT-Senate-July-29-Panel-1-Assessing-The-Grid.pdf"
       ],
       "notes": "1,949 active generation interconnection requests totaling ~463 GW as of June 30, 2026: storage ~171 / solar ~162 / gas ~78 / wind ~48 GW."
     },
@@ -1004,9 +1018,10 @@
       "dcRelevant": false,
       "sources": [
         "LBNL Queued Up 2025",
-        "LBNL Queued Up 2026"
+        "LBNL Queued Up 2026",
+        "https://emp.lbl.gov/sites/default/files/2026-06/Queued%20Up%202026%20Edition.pdf"
       ],
-      "notes": "191.3 GW across 432 active projects at end-2025 (LBNL Queued Up 2026) — down sharply from 523 GW as Cluster 15 pause/resubmission withdrawals cleared; CAISO accepted no new requests in 2024-25, Cluster 16 opens 2026."
+      "notes": "191.3 GW across 432 active projects at end-2025 (LBNL Queued Up 2026), down sharply from 523 GW as Cluster 15 pause/resubmission withdrawals cleared; CAISO accepted no new requests in 2024-25, Cluster 16 opens 2026."
     },
     {
       "id": "noniso-west",
@@ -1023,9 +1038,10 @@
       "dcRelevant": false,
       "sources": [
         "LBNL Queued Up 2025",
-        "LBNL Queued Up 2026"
+        "LBNL Queued Up 2026",
+        "https://emp.lbl.gov/sites/default/files/2026-06/Queued%20Up%202026%20Edition.pdf"
       ],
-      "notes": "567.4 GW across 1,603 active projects at end-2025 (LBNL Queued Up 2026) — still the largest US queue volume, ahead of every ISO/RTO."
+      "notes": "567.4 GW across 1,603 active projects at end-2025 (LBNL Queued Up 2026), still the largest US queue volume, ahead of every ISO/RTO."
     },
     {
       "id": "coastal-va-offshore-wind",
@@ -1067,7 +1083,8 @@
       "dcRelevant": true,
       "sources": [
         "GE Vernova Q4 2025 earnings",
-        "Utility Dive July 2026"
+        "Utility Dive July 2026",
+        "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000147/gevpressrelease2q26.htm"
       ],
       "notes": "116 GW of gas turbine orders plus slot reservations at end of Q2 2026 (from 83 GW at end-2025 and 100 GW at Q1); 20 GW signed in Q2 alone, targeting 125+ GW under contract by end of 2026 with capacity ramping to 24 GW/yr by 2028. Most demand is data-center-driven gas."
     },
@@ -1086,7 +1103,9 @@
       "dcRelevant": true,
       "sources": [
         "LBNL Queued Up 2026",
-        "PJM news release Apr 2026"
+        "PJM news release Apr 2026",
+        "https://emp.lbl.gov/sites/default/files/2026-06/Queued%20Up%202026%20Edition.pdf",
+        "https://insidelines.pjm.com/over-800-new-generation-projects-seek-to-connect-under-pjms-reformed-process/"
       ],
       "notes": "Active gas capacity in US interconnection queues rose 86% in 2025 to 253 GW (LBNL Queued Up 2026); PJM's 2026 Cycle 1 intake was ~78% gas + storage by GW. Replaces an earlier 55%-of-new-entries stat whose FERC attribution could not be verified."
     },
@@ -1169,15 +1188,16 @@
       "state": "Multi",
       "status": "active",
       "category": "regulatory",
-      "expectedOnline": "Live; accepting applications since July 31, 2026",
+      "expectedOnline": "Live; four projects accepted as of November 10, 2026",
       "offtaker": null,
       "dcRelevant": true,
       "sources": [
         "PJM filings",
         "FERC dockets",
-        "PJM Inside Lines July 2026"
+        "PJM Inside Lines July 2026",
+        "https://insidelines.pjm.com/pjm-accepts-first-expedited-interconnection-track-projects/"
       ],
-      "notes": "FERC accepted PJM's Expedited Interconnection Track June 9, 2026; PJM began accepting applications July 31. Up to 10 requests per calendar year in 2026-27, >=250 MW unforced capacity, GIA within 10 months, online within 3 years; sunsets end of 2027. No awards yet."
+      "notes": "FERC accepted PJM's Expedited Interconnection Track June 9, 2026; PJM began accepting applications July 31. Up to 10 requests per calendar year in 2026-27, >=250 MW unforced capacity, GIA within 10 months, online within 3 years; sunsets end of 2027. PJM accepted the first three proposals in October 2026: two ENGIE IR Holdings battery storage projects totaling 1,660 MW (Wayne, Pennsylvania, 860 MW; Galion, Ohio, 800 MW) and a 455 MW upgrade to the Hunterstown gas plant in Adams County, Pennsylvania. A fourth, a 500 MW Little Blue Solar LLC battery storage project in Beaver County, Pennsylvania, followed (PJM Inside Lines, November 10, 2026). The projects are slated to come online in mid-2029."
     },
     {
       "id": "tx-sb6-large-load-rule",
@@ -1189,16 +1209,19 @@
       "state": "TX",
       "status": "active",
       "category": "regulatory",
-      "expectedOnline": "Effective 2026",
+      "expectedOnline": "In effect since October 8, 2026",
       "offtaker": null,
       "dcRelevant": true,
       "sources": [
         "DLA Piper alert",
         "Greenberg Traurig",
         "Greenberg Traurig Mar 2026",
-        "ERCOT Senate deck July 2026"
+        "ERCOT Senate deck July 2026",
+        "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.194/58481adt.pdf",
+        "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+        "https://www.ercot.com/news/release/12102026-ercot-publishes-data"
       ],
-      "notes": "Draft 16 TAC 25.194 (PUCT Project 58481, published March 2026) sets interconnection standards for loads >=75 MW: study fees $100k (75-249 MW) / $300k (250+ MW), $50k/MW financial security, site control requirements. Still proposed as of Aug 2026. ERCOT is implementing SB6 operationally regardless: Batch Zero (~205 GW) study begins ~Sept 2026."
+      "notes": "The PUCT adopted 16 TAC 25.194 (Project 58481), with changes to the draft published in March 2026; the rule took effect October 8, 2026. It sets interconnection standards for loads of 75 MW or more in ERCOT: a $100,000 study fee, intermediate financial security of $50,000 per MW of requested peak demand, site control requirements, and security under the standard large load interconnection agreement of $50,000 per MW of contracted peak demand or the load's allocated system upgrade costs, whichever is greater. Batch Zero: on December 10, 2026 ERCOT reported that 234 of the 252 proposed large loads it audited (155,555 MW of 166,798 MW) met the criteria to proceed; the rest are disqualified from Batch Zero."
     },
     {
       "id": "ferc-large-load-anopr",
@@ -1210,15 +1233,17 @@
       "state": "US",
       "status": "active",
       "category": "regulatory",
-      "expectedOnline": "RTO responses due November 16, 2026; answers December 16",
+      "expectedOnline": "PJM filed November 16, 2026; effective dates requested for January 16 and March 16, 2027",
       "offtaker": null,
       "dcRelevant": true,
       "sources": [
         "https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration",
         "https://www.pjm.com/-/media/DotCom/committees-groups/workshops/cllsco/2026/20261026/20261026-item-04---pjm-to-large-load-mc-consultation-notice.pdf",
-        "McGuireWoods"
+        "McGuireWoods",
+        "https://www.pjm.com/-/media/DotCom/committees-groups/workshops/cllsco/2026/20261123/20261123-item-02---november-16-large-load-and-co-located-load-filings-chart.pdf",
+        "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
       ],
-      "notes": "FERC acted on its June 2026 deadline: Section 206 show-cause orders issued June 18, 2026 to all six RTOs/ISOs, directing them to justify existing tariffs or file reforms for large-load/data-center interconnection, including expedited studies for co-located large loads; a large load is 50 MW or more connected above 69 kV. The original 60-day response window was held in abeyance for 90 days; responses are now due November 16, 2026, with answers due December 16, and PJM plans to file its co-located load compliance and a section 205 large-load filing on or before that date. Earlier steps: PJM co-location transparency order (Dec 2025), SPP HILL process approved (Jan 2026)."
+      "notes": "FERC acted on its June 2026 deadline: Section 206 show-cause orders issued June 18, 2026 to all six RTOs/ISOs, directing them to justify existing tariffs or file reforms for large-load/data-center interconnection, including expedited studies for co-located large loads; a large load is 50 MW or more connected above 69 kV. The original 60-day response window was held in abeyance for 90 days; responses were due November 16, 2026, with answers due December 16. PJM filed on November 16: its Fast Energization Process and new transmission services proposal under section 205 (ER27-531), which answers the show-cause order and partly complies with the co-located load order, with a March 16, 2027 effective date requested for part of it; and ride-through and other operating requirements for large computational load (ER27-522), requested effective January 16, 2027. The PJM transmission owners filed rates, cost allocation and cost recovery for large and co-located loads the same day (ER27-520). On December 17, 2026 FERC ruled on rehearing, clarification and compliance in the PJM co-located load case (EL25-49-003): it sustained its April and June 2026 orders as modified and accepted PJM's third compliance filing, effective April 16, 2026. The other five grid operators' responses have not been read for this row. Earlier steps: PJM co-location transparency order (Dec 2025), SPP HILL process approved (Jan 2026)."
     },
     {
       "id": "vistra-meta-existing-fleet",
@@ -2371,6 +2396,253 @@
       "asset": "existing",
       "announced": "2026-11-17",
       "announcedSource": "https://sabey.com/news/sabey-data-centers-enters-10-year-solar-agreement-for-130-gwh-of-renewable-energy-annually"
+    },
+    {
+      "id": "meta-mn8-walker",
+      "projectName": "Walker Solar 80 MW (Meta PPA)",
+      "sponsor": "MN8 Energy",
+      "capacityMW": 80,
+      "type": "solar",
+      "iso": "PJM",
+      "state": "PA",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "By end of 2026",
+      "offtaker": "Meta (long-term PPA)",
+      "dcRelevant": true,
+      "sources": [
+        "https://mn8.com/mn8-energy-supports-metas-u-s-data-center-operations-with-80-mw-solar-project-in-pennsylvania/"
+      ],
+      "notes": "MN8 Energy's February 24, 2026 release: a long-term power purchase agreement under which Meta buys 100 percent of the offtake of the 80 MW Walker Solar project in Juniata County, Pennsylvania, the first agreement between the two companies. The project was under development and targeted to begin operations by the end of 2026. The release states no term in years. Found in the December 2026 check of earlier gaps.",
+      "firmness": "signed",
+      "firmnessSource": "https://mn8.com/mn8-energy-supports-metas-u-s-data-center-operations-with-80-mw-solar-project-in-pennsylvania/",
+      "reviewed": "2026-12-21",
+      "asset": "new-build",
+      "announced": "2026-02-24",
+      "announcedSource": "https://mn8.com/mn8-energy-supports-metas-u-s-data-center-operations-with-80-mw-solar-project-in-pennsylvania/"
+    },
+    {
+      "id": "google-xcel-pine-island",
+      "projectName": "Xcel Energy service for Google's Pine Island data center (MN)",
+      "sponsor": "Xcel Energy (Northern States Power)",
+      "capacityMW": null,
+      "type": "utility",
+      "iso": "MISO",
+      "state": "MN",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "Not stated; needs Minnesota PUC approval",
+      "offtaker": "Google (electric service agreement)",
+      "dcRelevant": true,
+      "sources": [
+        "https://newsroom.xcelenergy.com/news/xcel-energy-to-power-new-google-data-center-in-minnesota"
+      ],
+      "notes": "Xcel Energy's February 24, 2026 release: Xcel recently signed an agreement to supply power for a new Google data center in Pine Island, Minnesota, with Google paying all costs for its new service. As part of the agreement the companies are bringing 1,900 MW of new clean energy to the grid through a Clean Energy Accelerator Charge: 1,400 MW of wind, 200 MW of solar and 300 MW of long-duration energy storage. The release says the Minnesota Public Utilities Commission must approve the electric service agreement; no decision is recorded here. The release does not state the size of Google's load, and the 1,900 MW is new generation and storage, so no capacity is booked. Found in the December 2026 check of earlier gaps.",
+      "firmness": "signed",
+      "firmnessSource": "https://newsroom.xcelenergy.com/news/xcel-energy-to-power-new-google-data-center-in-minnesota",
+      "reviewed": "2026-12-21",
+      "asset": "mixed",
+      "announced": "2026-02-24",
+      "announcedSource": "https://newsroom.xcelenergy.com/news/xcel-energy-to-power-new-google-data-center-in-minnesota"
+    },
+    {
+      "id": "meta-apex-starling",
+      "projectName": "Starling Solar 144 MW (Meta PPA)",
+      "sponsor": "Apex Clean Energy",
+      "capacityMW": 144,
+      "type": "solar",
+      "iso": "ERCOT",
+      "state": "TX",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "2027",
+      "offtaker": "Meta (PPA for the project's environmental attributes)",
+      "dcRelevant": true,
+      "sources": [
+        "https://www.apexcleanenergy.com/news/apex-and-meta-add-144-mw-of-texas-solar-to-long-standing-partnership/"
+      ],
+      "notes": "Apex Clean Energy's September 16, 2026 release: a power purchase agreement with Meta for exclusive rights to all environmental attributes associated with energy from the 144 MW Starling Solar project in Gonzales County, Texas, including all renewable energy credits. It is the seventh transaction between the two companies. Commercial operations are expected in 2027. The release states no term. Found in the December 2026 check of earlier gaps.",
+      "firmness": "signed",
+      "firmnessSource": "https://www.apexcleanenergy.com/news/apex-and-meta-add-144-mw-of-texas-solar-to-long-standing-partnership/",
+      "reviewed": "2026-12-21",
+      "asset": "new-build",
+      "announced": "2026-09-16",
+      "announcedSource": "https://www.apexcleanenergy.com/news/apex-and-meta-add-144-mw-of-texas-solar-to-long-standing-partnership/"
+    },
+    {
+      "id": "google-blackhills-cheyenne",
+      "projectName": "Black Hills service for Google's Cheyenne data center (WY)",
+      "sponsor": "Black Hills Corp.",
+      "capacityMW": 590,
+      "type": "utility",
+      "iso": "WECC",
+      "state": "WY",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "Late 2027, ramping to peak load in 2030",
+      "offtaker": "Google (large power contract service and generation facilities agreements through 2048)",
+      "dcRelevant": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1130464/000119312526415597/bkh-ex99_1.htm"
+      ],
+      "notes": "Black Hills' October 6, 2026 release (8-K exhibit): definitive agreements signed, effective September 30, 2026, with terms through 2048, to serve a planned Google data center in Cheyenne, Wyoming. Black Hills will provide up to 590 MW of grid-connected energy service, 564 MW of it from new company-owned gas generation at the Cheyenne Prairie Generating Station and 26 MW from market purchases and retail service. It will also manage about 2.1 GW of third-party contracted Wyoming resources through a private microgrid; the project's total resource mix is 2.7 GW including reserve margins. Only the 590 MW of grid-connected service is booked here; the release does not state the data center's peak load. Service is planned to begin in late 2027. Found in the December 2026 check of earlier gaps.",
+      "upTo": true,
+      "firmness": "signed",
+      "firmnessSource": "https://www.sec.gov/Archives/edgar/data/1130464/000119312526415597/bkh-ex99_1.htm",
+      "reviewed": "2026-12-21",
+      "asset": "mixed",
+      "announced": "2026-10-06",
+      "announcedSource": "https://www.sec.gov/Archives/edgar/data/1130464/000119312526415597/bkh-ex99_1.htm"
+    },
+    {
+      "id": "vistra-diamondback-bryant-ranch",
+      "projectName": "Bryant Ranch on-site power, 486 MW first phase (Vistra, Diamondback, Helix)",
+      "sponsor": "Vistra, Diamondback Energy and Helix Digital Infrastructure",
+      "capacityMW": 486,
+      "type": "hybrid",
+      "iso": "ERCOT",
+      "state": "TX",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "Q4 2027, ramping through Q2 2028",
+      "offtaker": "Undisclosed frontier AI lab (15-year PPA)",
+      "dcRelevant": true,
+      "sources": [
+        "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/"
+      ],
+      "notes": "The companies' December 2, 2026 release: a joint venture to build a multi-technology bridge-to-grid power solution for a data center campus at Bryant Ranch near Midland, Texas. A leading frontier AI lab, not named, has executed definitive power agreements for phase one; under a 15-year power purchase agreement with the customer, Vistra will develop and operate the power solution. Phase one is 486 MW, targeting commercial operations in the fourth quarter of 2027 with power ramping through the second quarter of 2028. Diamondback provides about 2,000 acres and has committed natural gas as fuel. A grid connection of up to 800 MW could follow as early as 2029, subject to completion of ERCOT's Batch Zero study process; it is not counted here.",
+      "firmness": "signed",
+      "firmnessSource": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/",
+      "reviewed": "2026-12-21",
+      "asset": "new-build",
+      "announced": "2026-12-02",
+      "announcedSource": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/"
+    },
+    {
+      "id": "williams-argo-tx",
+      "projectName": "Project Argo on-site gas power, 2.5 GW (Williams)",
+      "sponsor": "Williams",
+      "capacityMW": 2500,
+      "type": "gas",
+      "iso": "Undisclosed",
+      "state": "TX",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "First power Q4 2028, ramping in phases through 2030",
+      "offtaker": "Undisclosed hyperscaler (20-year term after the final phase)",
+      "dcRelevant": true,
+      "sources": [
+        "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/"
+      ],
+      "notes": "Williams' December 2, 2026 release: definitive agreements signed with an investment-grade hyperscaler, not named, to develop Project Argo, a 2.5 GW power generation project in Texas. Williams will provide 2.5 GW of generation capacity, with first power expected in the fourth quarter of 2028 and ramping in phases through 2030, under a 20-year contractual term that starts on completion of the final phase in 2030. The project includes natural gas pipelines to supply on-site generation. The release names no county and no project cost.",
+      "firmness": "signed",
+      "firmnessSource": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+      "reviewed": "2026-12-21",
+      "asset": "new-build",
+      "announced": "2026-12-02",
+      "announcedSource": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/"
+    },
+    {
+      "id": "vistra-amazon-beaver-valley",
+      "projectName": "Vistra-Amazon Beaver Valley PPA",
+      "sponsor": "Vistra",
+      "capacityMW": 1872,
+      "type": "nuclear",
+      "iso": "PJM",
+      "state": "PA",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "Begins January 1, 2027; full by January 1, 2029",
+      "offtaker": "Amazon (20-year PPA)",
+      "dcRelevant": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
+      ],
+      "notes": "Vistra's December 21, 2026 8-K: a 20-year agreement to supply Amazon a total of 1,872 MW of carbon-free energy, capacity and attributes from the Beaver Valley nuclear plant in Shippingport, Pennsylvania, beginning January 1, 2027 and ramping fully by January 1, 2029. Vistra's release the same day calls it a 20-year power purchase agreement for Beaver Valley's existing capacity of nearly 1,900 MW and says the electricity flows into the PJM grid. Neither document names a data center. The release mentions the 140 MW Beaver Valley uprate announced in January 2026 separately; that uprate is booked in the Vistra-Meta row.",
+      "firmness": "signed",
+      "firmnessSource": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "reviewed": "2026-12-21",
+      "asset": "existing",
+      "announced": "2026-12-21",
+      "announcedSource": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
+    },
+    {
+      "id": "vistra-xenergy-amazon-beaver-valley",
+      "projectName": "Xe-100 plant at Beaver Valley (Vistra, X-energy, Amazon)",
+      "sponsor": "Vistra and X-energy",
+      "capacityMW": 960,
+      "type": "nuclear",
+      "iso": "PJM",
+      "state": "PA",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "Not stated; subject to a final investment decision",
+      "offtaker": "Amazon (development funding; would sign a long-term purchase agreement after a feasibility determination)",
+      "dcRelevant": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+      ],
+      "notes": "Vistra's December 21, 2026 release: commercial agreements to begin the feasibility determination for a 960 MW plant, 12 Xe-100 units, at the Beaver Valley site in Shippingport, Pennsylvania. Vistra and X-energy have a joint development agreement; Amazon supports development through a funding agreement with Vistra and, upon a feasibility determination, would enter into a long-term purchase agreement for the plant's power once it operates. Vistra's 8-K says the agreements cover development activities and feasibility work. No target date and no named data center.",
+      "firmness": "preliminary",
+      "firmnessSource": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm",
+      "reviewed": "2026-12-21",
+      "asset": "new-build",
+      "announced": "2026-12-21",
+      "announcedSource": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
+    },
+    {
+      "id": "amazon-nipsco-genco",
+      "projectName": "NIPSCO service for Amazon's northern Indiana data centers",
+      "sponsor": "NiSource (NIPSCO and NiSource Generation Company)",
+      "capacityMW": 2800,
+      "type": "utility",
+      "iso": "MISO",
+      "state": "IN",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "Begins 2027; 2,800 MW by the end of 2032",
+      "offtaker": "Amazon Data Services (15-year special contract)",
+      "dcRelevant": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000027/nix-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000045/nix-20260331.htm",
+        "https://www.in.gov/iurc/files/ord_46322_061726.pdf",
+        "https://www.in.gov/iurc/files/ord_46442_111826.pdf",
+        "https://www.ferc.gov/sites/default/files/2026-11/E-4-ER26-3474-000.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm"
+      ],
+      "notes": "NiSource's 2025 10-K (filed February 11, 2026): in September 2025 NIPSCO entered into an agreement with Amazon Data Services, a wholly owned subsidiary of Amazon.com, to provide electricity to its data centers under a capacity commitment beginning in 2027 and increasing annually to 2,400 MW by the end of 2032, with up to 3,000 MW of dispatchable generation to be built to provide the service. The initial term ends 15 years after the first data center is energized, and Amazon.com guarantees the payments. The Indiana Utility Regulatory Commission approved the contract, dated September 18, 2025, and the related power purchase agreement between NIPSCO and GenCo on June 17, 2026 (Cause No. 46322). NiSource's 10-Q for the first quarter of 2026 (filed May 6, 2026) says amendments entered into in March and May 2026 increase the committed capacity beginning in 2029 to a total capacity commitment of 2,800 MW by the end of 2032, with the added demand served from GenCo's pool of resources. The IURC approved the second, third and fourth amendments (dated March 9, May 1 and June 3, 2026), which its order describes as an additional 400 MW of capacity, on November 18, 2026 (Cause No. 46442). FERC authorized GenCo's sales to NIPSCO under the Amazon power purchase agreement on November 19, 2026 (ER26-3474). The row books the 2,800 MW total commitment that NiSource states. NiSource's 10-Q for the third quarter (filed October 28, 2026) says Amazon may terminate for convenience after certain notice periods and has a one-time option, exercisable no later than March 31, 2029, to reduce committed capacity by 1,200 MW from January 31, 2032, and that the combined cycle plant built for the contract is now expected to reach commercial operation during 2030. Found in the December 2026 check of earlier gaps.",
+      "firmness": "signed",
+      "firmnessSource": "https://www.in.gov/iurc/files/ord_46322_061726.pdf",
+      "reviewed": "2026-12-22",
+      "asset": "mixed"
+    },
+    {
+      "id": "alphabet-nipsco-michigan-city",
+      "projectName": "NIPSCO service for an Alphabet data center in Michigan City (IN)",
+      "sponsor": "NiSource (NIPSCO and NiSource Generation Company)",
+      "capacityMW": 300,
+      "type": "utility",
+      "iso": "MISO",
+      "state": "IN",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "Summer 2026, rising to 300 MW in 2030",
+      "offtaker": "Alphabet subsidiary (15-year special contract)",
+      "dcRelevant": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000045/nix-20260331.htm",
+        "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/60652f2d-ee89-f111-ab10-001dd802f839/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46393_072726_.pdf",
+        "https://www.ferc.gov/sites/default/files/2026-11/E-4-ER26-3474-000.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm"
+      ],
+      "notes": "NiSource's 10-Q for the first quarter of 2026 (filed May 6, 2026): in March 2026 NIPSCO entered into an agreement with a wholly owned subsidiary of Alphabet to provide electricity to the subsidiary's data center under a capacity commitment beginning in summer 2026 and increasing to 300 MW commencing in 2030, with an initial term of 15 years. Supply comes from a pool of generation owned or contracted for by NIPSCO and its affiliates, mainly GenCo. The Indiana Utility Regulatory Commission approved the contract, dated March 6, 2026, and the related power purchase agreement between NIPSCO and GenCo on July 27, 2026 (Cause No. 46393). Its order says the customer is constructing a data center in Michigan City, Indiana, and states the 15-year term and the 300 MW size. NiSource's 10-Q for the third quarter (filed October 28, 2026) records that the order approved the application as filed, without change. FERC authorized GenCo's sales to NIPSCO under the Alphabet power purchase agreement on November 19, 2026 (ER26-3475). The documents name a subsidiary of Alphabet and do not name Google. Found in the December 2026 check of earlier gaps.",
+      "firmness": "signed",
+      "firmnessSource": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/60652f2d-ee89-f111-ab10-001dd802f839/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46393_072726_.pdf",
+      "reviewed": "2026-12-22",
+      "asset": "mixed"
     }
   ]
 }
