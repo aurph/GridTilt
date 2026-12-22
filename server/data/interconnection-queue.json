@@ -954,7 +954,7 @@
         "ERCOT monthly ops",
         "ERCOT Senate deck July 2026"
       ],
-      "notes": "~474 GW of large loads seeking interconnection as of June 2026, ~90% data centers (per ERCOT Senate testimony July 2026) — roughly double the late-2025 figure. ~205 GW eligible for the SB6 'Batch Zero' interconnection study beginning ~Sept 2026."
+      "notes": "~474 GW of large loads seeking interconnection as of June 2026, ~90% data centers (per ERCOT Senate testimony July 2026), roughly double the late-2025 figure. ~205 GW eligible for the SB6 'Batch Zero' interconnection study beginning ~Sept 2026."
     },
     {
       "id": "ercot-generation",
@@ -1010,7 +1010,7 @@
         "LBNL Queued Up 2025",
         "LBNL Queued Up 2026"
       ],
-      "notes": "191.3 GW across 432 active projects at end-2025 (LBNL Queued Up 2026) — down sharply from 523 GW as Cluster 15 pause/resubmission withdrawals cleared; CAISO accepted no new requests in 2024-25, Cluster 16 opens 2026."
+      "notes": "191.3 GW across 432 active projects at end-2025 (LBNL Queued Up 2026), down sharply from 523 GW as Cluster 15 pause/resubmission withdrawals cleared; CAISO accepted no new requests in 2024-25, Cluster 16 opens 2026."
     },
     {
       "id": "noniso-west",
@@ -1029,7 +1029,7 @@
         "LBNL Queued Up 2025",
         "LBNL Queued Up 2026"
       ],
-      "notes": "567.4 GW across 1,603 active projects at end-2025 (LBNL Queued Up 2026) — still the largest US queue volume, ahead of every ISO/RTO."
+      "notes": "567.4 GW across 1,603 active projects at end-2025 (LBNL Queued Up 2026), still the largest US queue volume, ahead of every ISO/RTO."
     },
     {
       "id": "coastal-va-offshore-wind",
