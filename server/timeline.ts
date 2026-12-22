@@ -25,6 +25,7 @@ export const TIMELINE_EVENT_TYPES = [
   "token_price",
   "research",
   "state_action",
+  "update",
   "correction",
 ] as const;
 export type TimelineEventType = (typeof TIMELINE_EVENT_TYPES)[number];
@@ -37,7 +38,7 @@ export type Magnitude =
   | { unit: "USD/M tokens"; value: number };
 
 /** What the date means for this event. */
-export type DateBasis = "announced" | "released" | "published" | "scheduled" | "issued" | "corrected" | "observed" | "priced";
+export type DateBasis = "announced" | "released" | "published" | "scheduled" | "issued" | "updated" | "corrected" | "observed" | "priced";
 
 export interface TimelineEvent {
   id: string;
@@ -463,7 +464,7 @@ export function buildStateEvents(root: StatePagesRoot): TimelineEvent[] {
   return out;
 }
 
-// ─── Published corrections ──────────────────────────────────────────────────
+// ─── Change log: updates and corrections ────────────────────────────────────
 
 export interface ChangeLogRoot {
   changes: Array<{ id: string; kind: string; reviewed: string; sourceUrl?: string; short?: { label: string; before: string; after: string; url: string } }>;
@@ -476,23 +477,32 @@ export function inAppPath(url: string | undefined): string | null {
   return m ? m[1] || "/" : null;
 }
 
+/**
+ * One event per change-log entry with a short form. The entry's own kind
+ * decides what it is called: an "update" (a routine data refresh) is an
+ * Update and is never titled, typed or keyed as a correction; only an entry
+ * recorded as a "correction" is a Correction. Any other kind is not an event.
+ */
 export function buildCorrectionEvents(root: ChangeLogRoot): TimelineEvent[] {
   const out: TimelineEvent[] = [];
   for (const c of root.changes) {
+    if (c.kind !== "update" && c.kind !== "correction") continue;
     if (!isDay(c.reviewed) || !c.short) continue;
     const path = inAppPath(c.short.url);
     if (!path) continue;
+    const correction = c.kind === "correction";
+    const key = `${correction ? "correction" : "update"}:${c.id}`;
     out.push({
-      id: `correction:${c.id}`,
+      id: key,
       date: c.reviewed,
-      dateBasis: "corrected",
-      eventType: "correction",
-      title: `Correction: ${c.short.label}`,
+      dateBasis: correction ? "corrected" : "updated",
+      eventType: correction ? "correction" : "update",
+      title: `${correction ? "Correction" : "Update"}: ${c.short.label}`,
       description: `Was ${c.short.before}. Now ${c.short.after}.`,
       sourceTool: path.split("?")[0].split("/").slice(0, 2).join("/") || "/",
       sourceUrl: path,
       sourceLinks: httpsOnly([c.sourceUrl]),
-      recordKey: `correction:${c.id}`,
+      recordKey: key,
     });
   }
   return out;

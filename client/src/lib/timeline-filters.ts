@@ -11,6 +11,7 @@ export const EVENT_TYPES = [
   "token_price",
   "research",
   "state_action",
+  "update",
   "correction",
 ] as const;
 export type EventType = (typeof EVENT_TYPES)[number];
@@ -24,6 +25,7 @@ export const TYPE_LABELS: Record<EventType, { chip: string; plural: string }> = 
   token_price: { chip: "Token prices", plural: "token price changes" },
   research: { chip: "Research", plural: "research posts" },
   state_action: { chip: "State actions", plural: "state actions" },
+  update: { chip: "Updates", plural: "updates" },
   correction: { chip: "Corrections", plural: "corrections" },
 };
 
@@ -190,7 +192,7 @@ export function groupByMonth(events: TimelineEvent[]): Array<{ month: string; la
 
 // Significance order for the week strip: types whose size is a physical
 // buildout first, then by size within the same unit, then newest.
-const SIGNIFICANCE_ORDER: EventType[] = ["power_deal", "cluster_announced", "state_action", "price_milestone", "token_price", "model_release", "earnings", "research", "correction"];
+const SIGNIFICANCE_ORDER: EventType[] = ["power_deal", "cluster_announced", "state_action", "price_milestone", "token_price", "model_release", "earnings", "research", "update", "correction"];
 
 export function compareSignificance(a: TimelineEvent, b: TimelineEvent): number {
   const am = a.magnitude ? 0 : 1;

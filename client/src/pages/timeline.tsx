@@ -417,7 +417,7 @@ function MagnitudeBadge({ e }: { e: TimelineEvent }) {
 }
 
 // One accent at different strengths and shapes: buildout events solid, market
-// and model events lighter, GridTilt's own posts and corrections outlined.
+// and model events lighter, GridTilt's own posts, updates and corrections outlined.
 const MARKERS: Record<EventType, { shape: "square" | "diamond" | "circle" | "triangle" | "bar"; fill: boolean; opacity: number }> = {
   power_deal: { shape: "square", fill: true, opacity: 1 },
   cluster_announced: { shape: "diamond", fill: true, opacity: 1 },
@@ -427,6 +427,7 @@ const MARKERS: Record<EventType, { shape: "square" | "diamond" | "circle" | "tri
   token_price: { shape: "triangle", fill: false, opacity: 0.7 },
   model_release: { shape: "circle", fill: true, opacity: 0.45 },
   research: { shape: "bar", fill: true, opacity: 0.45 },
+  update: { shape: "circle", fill: false, opacity: 0.6 },
   correction: { shape: "diamond", fill: false, opacity: 0.6 },
 };
 
