@@ -2576,6 +2576,58 @@
       "asset": "new-build",
       "announced": "2026-12-21",
       "announcedSource": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
+    },
+    {
+      "id": "amazon-nipsco-genco",
+      "projectName": "NIPSCO service for Amazon's northern Indiana data centers",
+      "sponsor": "NiSource (NIPSCO and NiSource Generation Company)",
+      "capacityMW": 2800,
+      "type": "utility",
+      "iso": "MISO",
+      "state": "IN",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "Begins 2027; 2,800 MW by the end of 2032",
+      "offtaker": "Amazon Data Services (15-year special contract)",
+      "dcRelevant": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000027/nix-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000045/nix-20260331.htm",
+        "https://www.in.gov/iurc/files/ord_46322_061726.pdf",
+        "https://www.in.gov/iurc/files/ord_46442_111826.pdf",
+        "https://www.ferc.gov/sites/default/files/2026-11/E-4-ER26-3474-000.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm"
+      ],
+      "notes": "NiSource's 2025 10-K (filed February 11, 2026): in September 2025 NIPSCO entered into an agreement with Amazon Data Services, a wholly owned subsidiary of Amazon.com, to provide electricity to its data centers under a capacity commitment beginning in 2027 and increasing annually to 2,400 MW by the end of 2032, with up to 3,000 MW of dispatchable generation to be built to provide the service. The initial term ends 15 years after the first data center is energized, and Amazon.com guarantees the payments. The Indiana Utility Regulatory Commission approved the contract, dated September 18, 2025, and the related power purchase agreement between NIPSCO and GenCo on June 17, 2026 (Cause No. 46322). NiSource's 10-Q for the first quarter of 2026 (filed May 6, 2026) says amendments entered into in March and May 2026 increase the committed capacity beginning in 2029 to a total capacity commitment of 2,800 MW by the end of 2032, with the added demand served from GenCo's pool of resources. The IURC approved the second, third and fourth amendments (dated March 9, May 1 and June 3, 2026), which its order describes as an additional 400 MW of capacity, on November 18, 2026 (Cause No. 46442). FERC authorized GenCo's sales to NIPSCO under the Amazon power purchase agreement on November 19, 2026 (ER26-3474). The row books the 2,800 MW total commitment that NiSource states. NiSource's 10-Q for the third quarter (filed October 28, 2026) says Amazon may terminate for convenience after certain notice periods and has a one-time option, exercisable no later than March 31, 2029, to reduce committed capacity by 1,200 MW from January 31, 2032, and that the combined cycle plant built for the contract is now expected to reach commercial operation during 2030. Found in the December 2026 check of earlier gaps.",
+      "firmness": "signed",
+      "firmnessSource": "https://www.in.gov/iurc/files/ord_46322_061726.pdf",
+      "reviewed": "2026-12-22",
+      "asset": "mixed"
+    },
+    {
+      "id": "alphabet-nipsco-michigan-city",
+      "projectName": "NIPSCO service for an Alphabet data center in Michigan City (IN)",
+      "sponsor": "NiSource (NIPSCO and NiSource Generation Company)",
+      "capacityMW": 300,
+      "type": "utility",
+      "iso": "MISO",
+      "state": "IN",
+      "status": "active",
+      "category": "ppa",
+      "expectedOnline": "Summer 2026, rising to 300 MW in 2030",
+      "offtaker": "Alphabet subsidiary (15-year special contract)",
+      "dcRelevant": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000045/nix-20260331.htm",
+        "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/60652f2d-ee89-f111-ab10-001dd802f839/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46393_072726_.pdf",
+        "https://www.ferc.gov/sites/default/files/2026-11/E-4-ER26-3474-000.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm"
+      ],
+      "notes": "NiSource's 10-Q for the first quarter of 2026 (filed May 6, 2026): in March 2026 NIPSCO entered into an agreement with a wholly owned subsidiary of Alphabet to provide electricity to the subsidiary's data center under a capacity commitment beginning in summer 2026 and increasing to 300 MW commencing in 2030, with an initial term of 15 years. Supply comes from a pool of generation owned or contracted for by NIPSCO and its affiliates, mainly GenCo. The Indiana Utility Regulatory Commission approved the contract, dated March 6, 2026, and the related power purchase agreement between NIPSCO and GenCo on July 27, 2026 (Cause No. 46393). Its order says the customer is constructing a data center in Michigan City, Indiana, and states the 15-year term and the 300 MW size. NiSource's 10-Q for the third quarter (filed October 28, 2026) records that the order approved the application as filed, without change. FERC authorized GenCo's sales to NIPSCO under the Alphabet power purchase agreement on November 19, 2026 (ER26-3475). The documents name a subsidiary of Alphabet and do not name Google. Found in the December 2026 check of earlier gaps.",
+      "firmness": "signed",
+      "firmnessSource": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/60652f2d-ee89-f111-ab10-001dd802f839/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46393_072726_.pdf",
+      "reviewed": "2026-12-22",
+      "asset": "mixed"
     }
   ]
 }
